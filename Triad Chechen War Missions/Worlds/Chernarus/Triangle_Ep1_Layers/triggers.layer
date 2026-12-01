@@ -1,0 +1,126 @@
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ LossesRF90 {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Федеральные войска понесли критические потери. Победа ЧРИ"
+    m_sFactionKey "RF90"
+    m_iThreshold 5
+   }
+  }
+  coords 4917.363 322.781 5598.006
+ }
+ LossesCHRI {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Отряды ЧРИ понесли критические потери. Победа федеральных войск"
+    m_sFactionKey "CHRI"
+    m_iThreshold 3
+   }
+  }
+  coords 4919.363 322.781 5598.006
+ }
+}
+GenericEntity ObjectiveContest : "{2B3F9CB67479CFE7}Prefabs/Triggers/LL_Trigger_ZoneContest.et" {
+ components {
+  LL_TriggerZoneContest "{6A0F2E564940880E}" {
+   m_bBroadcastMessage 0
+   m_sZoneEntityName "ObjectiveTrigger"
+   m_sZoneDisplayName "объект"
+   m_sAttackerFaction "RF90"
+   m_sDefenderFaction "CHRI"
+   m_aFlagNames {
+    "ObjectiveFlag1"
+    "ObjectiveFlag2"
+    "ObjectiveFlag3"
+   }
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 1
+   m_fCaptureSeconds 60
+  }
+ }
+ coords 4985.937 320.08 5574.07
+}
+GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время эпизода истекло. Побеждает сторона, удерживающая объект"
+   m_iSeconds 3600
+  }
+ }
+ coords 4923.363 322.781 5598.006
+}
+PolylineShapeEntity ObjectiveTrigger : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
+ components {
+  LL_MapZoneComponent "{699CA7457093C9DF}" {
+   m_FillColor 0 0.502 0.125 0.392
+   m_OutlineColor 0 0.502 0.125 1
+   m_fOutlineWidth 7
+   m_bLineMode 0
+  }
+  LL_StatZoneComponent "{BA98EE6F237513BA}" {
+  }
+ }
+ coords 4985.937 320.08 5574.07
+ Points {
+   ShapePoint "{BF3C674C156B5172}" {
+    Position 150.000 0 0.000
+   }
+   ShapePoint "{5DBE6F4F3774E573}" {
+    Position 106.066 0 106.066
+   }
+   ShapePoint "{DDB2D6E45F2C2651}" {
+    Position 0.000 0 150.000
+   }
+   ShapePoint "{BA37FB1AC6FFD797}" {
+    Position -106.066 0 106.066
+   }
+   ShapePoint "{17D7A3A56B32569C}" {
+    Position -150.000 0 0.000
+   }
+   ShapePoint "{E6FB48D1F3C8A3CD}" {
+    Position -106.066 0 -106.066
+   }
+   ShapePoint "{88A5D7967963F1C6}" {
+    Position -0.000 0 -150.000
+   }
+   ShapePoint "{F95CD88CD25E8163}" {
+    Position 106.066 0 -106.066
+   }
+ }
+ IsClosed 1
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ RF90Supremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа федеральных войск. Создан четырёхкратный перевес численности над отрядами ЧРИ"
+    m_sFactionKey "RF90"
+    m_sVersusFaction "CHRI"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 4925.363 322.781 5598.006
+ }
+ CHRISupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа ЧРИ. Создан четырёхкратный перевес численности над федеральными войсками"
+    m_sFactionKey "CHRI"
+    m_sVersusFaction "RF90"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 4927.363 322.781 5598.006
+ }
+}
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ ObjectiveFlag1 {
+  coords 4890.029 321.58 5629.271
+ }
+ ObjectiveFlag2 {
+  coords 4934.269 320.64 5617.196
+ }
+ ObjectiveFlag3 {
+  coords 4967.4 320.58 5585.13
+ }
+}

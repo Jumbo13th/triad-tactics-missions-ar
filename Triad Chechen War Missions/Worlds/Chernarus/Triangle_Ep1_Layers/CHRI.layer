@@ -1,0 +1,53 @@
+$grp SCR_AIGroup : "{6AE8F976839ABFEC}Prefabs/Groups/INDFOR/TCW_Group_ChRI_PlatoonHQ.et" {
+ CH_PL1 {
+  components {
+   LL_GroupCallsign "{BE63781D7DE71E7C}" {
+    m_iCompany 0
+    m_iPlatoon 0
+    m_iSquad 0
+   }
+  }
+  coords 4970.938 320.881 5573.822
+  angles 0 -0.948 0
+ }
+}
+$grp SCR_AIGroup : "{6AE8F9768883EAB2}Prefabs/Groups/INDFOR/TCW_Group_ChRI_RifleSquad.et" {
+ CH_S1 {
+  components {
+   LL_GroupCallsign "{C6665B35870B6D8C}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
+  coords 4980.938 320.376 5573.987
+  angles 0 -0.948 0
+ }
+ CH_S2 {
+  components {
+   LL_GroupCallsign "{EE3CA460EABFB63E}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
+  coords 4990.936 319.793 5574.153
+  angles 0 -0.948 0
+ }
+ CH_S3 {
+  components {
+   LL_GroupCallsign "{45B8BFCB5314332A}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 2
+   }
+  }
+  coords 5000.935 319.27 5574.318
+  angles 0 -0.948 0
+ }
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ CHRIFreeze1 {
+  coords 4985.937 320.08 5574.07
+ }
+}

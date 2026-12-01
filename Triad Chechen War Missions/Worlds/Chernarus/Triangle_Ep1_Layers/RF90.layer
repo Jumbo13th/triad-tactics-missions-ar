@@ -1,0 +1,53 @@
+$grp SCR_AIGroup : "{6AE8F9761226A770}Prefabs/Groups/OPFOR/TCW_Group_RF90_PlatoonHQ.et" {
+ RF_PL1 {
+  components {
+   LL_GroupCallsign "{4D0B7DB2D8745C70}" {
+    m_iCompany 0
+    m_iPlatoon 0
+    m_iSquad 0
+   }
+  }
+  coords 5386.117 339.651 9143.012
+  angles 0 -76.095 0
+ }
+}
+$grp SCR_AIGroup : "{6AE8F97691853F5B}Prefabs/Groups/OPFOR/TCW_Group_RF90_RifleSquad.et" {
+ RF_S1 {
+  components {
+   LL_GroupCallsign "{C7FFA7E8E0180971}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
+  coords 5388.432 339.211 9151.333
+  angles 0 -77.975 0
+ }
+ RF_S2 {
+  components {
+   LL_GroupCallsign "{5773ADFE18A68A57}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
+  coords 5390.948 338.419 9162.118
+  angles 0 -76.033 0
+ }
+ RF_S3 {
+  components {
+   LL_GroupCallsign "{B7D138D6F0B81EDF}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 2
+   }
+  }
+  coords 5393.504 337.561 9172.047
+  angles 0 -76.634 0
+ }
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ RF90Freeze1 {
+  coords 5389.75 338.7 9157.128
+ }
+}
