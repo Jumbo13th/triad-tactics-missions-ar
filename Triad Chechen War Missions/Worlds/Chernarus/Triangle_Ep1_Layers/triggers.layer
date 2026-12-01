@@ -4,50 +4,61 @@ $grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss
    LL_TriggerCriticalLoss "{69BD22C250937F93}" {
     m_sMessage "Федеральные войска понесли критические потери. Победа ЧРИ"
     m_sFactionKey "RF90"
-    m_iThreshold 5
+    m_iThreshold 3
    }
   }
-  coords 4917.363 322.781 5598.006
+  coords 2510.784 254.512 9714.588
  }
  LossesCHRI {
   components {
    LL_TriggerCriticalLoss "{69BD22C250937F93}" {
     m_sMessage "Отряды ЧРИ понесли критические потери. Победа федеральных войск"
     m_sFactionKey "CHRI"
-    m_iThreshold 3
+    m_iThreshold 5
    }
   }
-  coords 4919.363 322.781 5598.006
+  coords 2512.784 254.512 9714.588
  }
 }
-GenericEntity ObjectiveContest : "{2B3F9CB67479CFE7}Prefabs/Triggers/LL_Trigger_ZoneContest.et" {
+GenericEntity ObjectiveCapture : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneCapture.et" {
  components {
-  LL_TriggerZoneContest "{6A0F2E564940880E}" {
+  LL_TriggerZoneCapture "{69BB4EC6DDE48C6F}" {
    m_bBroadcastMessage 0
+   m_sMessage "Отряды ЧРИ захватили блокпост"
    m_sZoneEntityName "ObjectiveTrigger"
-   m_sZoneDisplayName "объект"
-   m_sAttackerFaction "RF90"
-   m_sDefenderFaction "CHRI"
+   m_sZoneDisplayName "блокпост"
+   m_sAttackerFaction "CHRI"
+   m_sDefenderFaction "RF90"
    m_aFlagNames {
     "ObjectiveFlag1"
     "ObjectiveFlag2"
-    "ObjectiveFlag3"
    }
-   m_fStatPoints 20
+   m_fStatPoints 10
    m_fStatMaxPerPlayer 1
-   m_fCaptureSeconds 60
+   m_aConditions {
+    LL_TriggerFactionCondition "{9429CE99854A66BD}" {
+     m_sFaction "CHRI"
+     m_sVersusFaction "RF90"
+     m_fVersusMultiplier 3
+    }
+    LL_TriggerFactionCondition "{20336B0F8089BBD4}" {
+     m_sFaction "CHRI"
+     m_iVersusNumber 1
+    }
+   }
+   m_fHoldSeconds 180
   }
  }
- coords 4985.937 320.08 5574.07
+ coords 2520.784 254.512 9654.588
 }
 GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
  components {
   LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
-   m_sMessage "Время эпизода истекло. Побеждает сторона, удерживающая объект"
+   m_sMessage "Время эпизода истекло. Отряды ЧРИ не захватили блокпост. Победа федеральных войск"
    m_iSeconds 3600
   }
  }
- coords 4923.363 322.781 5598.006
+ coords 2514.784 254.512 9714.588
 }
 PolylineShapeEntity ObjectiveTrigger : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
  components {
@@ -60,32 +71,47 @@ PolylineShapeEntity ObjectiveTrigger : "{572E4151F14515AC}Prefabs/Map/LL_MapPoly
   LL_StatZoneComponent "{BA98EE6F237513BA}" {
   }
  }
- coords 4985.937 320.08 5574.07
+ coords 2520.784 254.512 9654.588
  Points {
-   ShapePoint "{BF3C674C156B5172}" {
-    Position 150.000 0 0.000
-   }
-   ShapePoint "{5DBE6F4F3774E573}" {
-    Position 106.066 0 106.066
-   }
-   ShapePoint "{DDB2D6E45F2C2651}" {
-    Position 0.000 0 150.000
-   }
-   ShapePoint "{BA37FB1AC6FFD797}" {
-    Position -106.066 0 106.066
-   }
-   ShapePoint "{17D7A3A56B32569C}" {
-    Position -150.000 0 0.000
-   }
-   ShapePoint "{E6FB48D1F3C8A3CD}" {
-    Position -106.066 0 -106.066
-   }
-   ShapePoint "{88A5D7967963F1C6}" {
-    Position -0.000 0 -150.000
-   }
-   ShapePoint "{F95CD88CD25E8163}" {
-    Position 106.066 0 -106.066
-   }
+  ShapePoint "{6B034BB7616677AC}" {
+   Position 5.732 0.411 42.419
+  }
+  ShapePoint "{DDB2D6E45F2C2651}" {
+   Position 33.448 2.314 41.613
+  }
+  ShapePoint "{6B034BB76604BBFC}" {
+   Position 45.995 2.681 18.637
+  }
+  ShapePoint "{6B034BB7681BACFA}" {
+   Position 44.357 2.607 -6.805
+  }
+  ShapePoint "{6B034BB76920D4B8}" {
+   Position 34.3 2.381 -52.525
+  }
+  ShapePoint "{6B034BB76A7D043B}" {
+   Position 20.326 1.725 -47.076
+  }
+  ShapePoint "{6B034BB76B9DC202}" {
+   Position -8.867 0.818 -39.793
+  }
+  ShapePoint "{6B034BB76ED5A1A0}" {
+   Position -63.44 -0.514 -39.155
+  }
+  ShapePoint "{6B034BB76FF99680}" {
+   Position -63.52 -0.986 -22.527
+  }
+  ShapePoint "{6B034BB7914A1420}" {
+   Position -46.312 -0.942 4.743
+  }
+  ShapePoint "{6B034BB791AB263C}" {
+   Position -45.109 -1.018 16.73
+  }
+  ShapePoint "{6B034BB79232E95E}" {
+   Position -28.586 -0.655 33.472
+  }
+  ShapePoint "{6B034BB796097A07}" {
+   Position -7.72 0.07 27.621
+  }
  }
  IsClosed 1
 }
@@ -99,7 +125,7 @@ $grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et
     m_fSupremacyRatio 4
    }
   }
-  coords 4925.363 322.781 5598.006
+  coords 2516.784 254.512 9714.588
  }
  CHRISupremacy {
   components {
@@ -110,17 +136,14 @@ $grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et
     m_fSupremacyRatio 4
    }
   }
-  coords 4927.363 322.781 5598.006
+  coords 2518.784 254.512 9714.588
  }
 }
 $grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
  ObjectiveFlag1 {
-  coords 4890.029 321.58 5629.271
+  coords 2526.804 254.567 9650.337
  }
  ObjectiveFlag2 {
-  coords 4934.269 320.64 5617.196
- }
- ObjectiveFlag3 {
-  coords 4967.4 320.58 5585.13
+  coords 2477.792 253.868 9644.323
  }
 }

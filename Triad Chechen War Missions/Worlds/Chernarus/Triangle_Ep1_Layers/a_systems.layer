@@ -34,6 +34,14 @@ PerceptionManager PerceptionManager : "{028DAEAD63E056BE}Prefabs/World/Game/Perc
  coords 7680.001 269.125 11522.001
 }
 LL_GameModeCoop LL_GameMode_Lobby1 : "{E270881FCEBB1B99}Prefabs/MP/Modes/Editor/LL_GameMode_Lobby.et" {
+ components {
+  SCR_TimeAndWeatherHandlerComponent "{5EE3229927D4D2F5}" {
+   m_bDateOverride 1
+   m_iDay 25
+   m_iMonth 4
+   m_iYear 1995
+  }
+ }
  coords 7680.001 269.047 11521.001
  m_iFreezeTime 600000
 }
