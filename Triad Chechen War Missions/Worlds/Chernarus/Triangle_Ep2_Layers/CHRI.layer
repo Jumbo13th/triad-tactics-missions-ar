@@ -1,6 +1,6 @@
 Vehicle CHRI_Ural4 : "{1449105FD658EDFB}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_CIV_forest.et" {
  components {
-  LL_VehicleSquadLinkComponent "{7F468E848923E2F9}" {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "CH_S09"
   }
   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
@@ -12,7 +12,7 @@ Vehicle CHRI_Ural4 : "{1449105FD658EDFB}Prefabs/Vehicles/Wheeled/Ural4320/Ural43
 }
 Vehicle CHRI_V2101_2 : "{1B416443AC87C8C2}Prefabs/Vehicles/Wheeled/V2101/V2101_darkRed.et" {
  components {
-  LL_VehicleSquadLinkComponent "{2B2C5B33372890AA}" {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "CH_S02"
   }
   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
@@ -24,7 +24,7 @@ Vehicle CHRI_V2101_2 : "{1B416443AC87C8C2}Prefabs/Vehicles/Wheeled/V2101/V2101_d
 }
 Vehicle CHRI_UAZ3 : "{5070B3749C7782D8}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_covered_CIV_JZD.et" {
  components {
-  LL_VehicleSquadLinkComponent "{6EA4189ED162C045}" {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "CH_S02"
   }
   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
@@ -208,7 +208,7 @@ SCR_AIGroup CH_S04 : "{6AE9E854DD441ABE}Prefabs/Groups/INDFOR/TCW_Group_ChRI_ATS
 }
 Vehicle CHRI_UAZ1 : "{870EB660433857D3}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_covered_CIV_teal.et" {
  components {
-  LL_VehicleSquadLinkComponent "{186C12C044F1BFB2}" {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "CH_S01"
   }
   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
@@ -1170,7 +1170,7 @@ $grp GenericEntity : "{A48EDE9CBA71B5A3}Prefabs/Props/Military/AmmoBoxes/USSR/Eq
 }
 Vehicle CHRI_V2101_1 : "{AE99BC6F557A648F}Prefabs/Vehicles/Wheeled/V2101/V2101_white.et" {
  components {
-  LL_VehicleSquadLinkComponent "{E96C4C90DEA4488C}" {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "CH_S01"
   }
   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
@@ -1196,7 +1196,7 @@ $grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/Restri
 }
 Vehicle CHRI_Ural3 : "{FB219B49A448A8EA}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered_CIV_JZD.et" {
  components {
-  LL_VehicleSquadLinkComponent "{0BF72D88336A1C94}" {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "CH_S08"
   }
   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {

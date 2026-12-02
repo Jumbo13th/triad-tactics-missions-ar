@@ -121,10 +121,6 @@ $grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et
   coords 2576.132 257.879 9658.768
  }
 }
-SCR_DestructibleBuildingEntity : "{5D6D34810978F2D9}Prefabs/Structures/Houses/Village/Larger buildings/Brickbuilding01.et" {
- coords 2712.982 0.106 10048.585
- angles 0 -112.945 0
-}
 GenericEntity LopatinoFlag1 : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
  coords 2719.743 274 9993.839
 }

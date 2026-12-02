@@ -1,0 +1,135 @@
+GenericEntity ZabolotnikContest : "{2B3F9CB67479CFE7}Prefabs/Triggers/LL_Trigger_ZoneContest.et" {
+ components {
+  LL_TriggerZoneContest "{6A0F2E564940880E}" {
+   m_bBroadcastMessage 0
+   m_sZoneEntityName "ZabolotnikTrigger"
+   m_sZoneDisplayName "Заболотник"
+   m_sAttackerFaction "RF90"
+   m_sDefenderFaction "CHRI"
+   m_aFlagNames {
+    "ZabolotnikFlag1"
+    "ZabolotnikFlag2"
+    "ZabolotnikFlag3"
+   }
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 1
+   m_fCaptureSeconds 60
+  }
+ }
+ coords 1147.091 335.219 10002.273
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ LossesRF90 {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Федеральные войска понесли критические потери. Победа ЧРИ"
+    m_sFactionKey "RF90"
+    m_iThreshold 5
+   }
+  }
+  coords 1147.091 310.12 9882.273
+ }
+ LossesCHRI {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Отряды ЧРИ понесли критические потери. Победа федеральных войск"
+    m_sFactionKey "CHRI"
+    m_iThreshold 3
+   }
+  }
+  coords 1149.091 310.12 9882.273
+ }
+}
+GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время эпизода истекло. Побеждает сторона, удерживающая Заболотник"
+   m_iSeconds 3600
+  }
+ }
+ coords 1151.091 310.12 9882.273
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ RF90Supremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа федеральных войск. Создан четырёхкратный перевес численности над отрядами ЧРИ"
+    m_sFactionKey "RF90"
+    m_sVersusFaction "CHRI"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 1153.091 310.12 9882.273
+ }
+ CHRISupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа ЧРИ. Создан четырёхкратный перевес численности над федеральными войсками"
+    m_sFactionKey "CHRI"
+    m_sVersusFaction "RF90"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 1155.091 310.12 9882.273
+ }
+}
+PolylineShapeEntity ZabolotnikTrigger : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
+ components {
+  LL_MapZoneComponent "{699CA7457093C9DF}" {
+   m_FillColor 0 0.125 0.502 0.392
+   m_OutlineColor 0 0.125 0.502 1
+   m_fOutlineWidth 7
+   m_bLineMode 0
+  }
+  LL_StatZoneComponent "{E10A6F79F314D1D3}" {
+  }
+ }
+ coords 1147.091 335.219 10002.273
+ Points {
+  ShapePoint "{A01E2CC2E6EE82F1}" {
+   Position -132.091 -4.313 -27.273
+  }
+  ShapePoint "{48787D3A8F65AB70}" {
+   Position -102.091 -2.828 9.727
+  }
+  ShapePoint "{AA90FF67FCD29844}" {
+   Position -42.091 -0.188 47.727
+  }
+  ShapePoint "{FD1211C40E1C12DC}" {
+   Position 2.909 -1.125 77.727
+  }
+  ShapePoint "{E876FACB97DE0C82}" {
+   Position 67.909 -0.781 79.727
+  }
+  ShapePoint "{216B0B9C34DCEDEE}" {
+   Position 110.909 -1.719 45.727
+  }
+  ShapePoint "{86D629AE74332D42}" {
+   Position 114.909 -1.063 -10.273
+  }
+  ShapePoint "{B03A9B5887FFF57C}" {
+   Position 90.909 -2.75 -52.273
+  }
+  ShapePoint "{3D35083B15C605AE}" {
+   Position 22.909 -5.781 -64.273
+  }
+  ShapePoint "{2B9DC300A43E3C6C}" {
+   Position -37.091 -6.219 -54.273
+  }
+  ShapePoint "{517D81622CF6834E}" {
+   Position -97.091 -5.313 -52.273
+  }
+ }
+ IsClosed 1
+}
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ ZabolotnikFlag1 {
+  coords 1180 335.219 10008
+ }
+ ZabolotnikFlag2 {
+  coords 1098 335.219 10012
+ }
+ ZabolotnikFlag3 {
+  coords 1236 334.5 10020
+ }
+}

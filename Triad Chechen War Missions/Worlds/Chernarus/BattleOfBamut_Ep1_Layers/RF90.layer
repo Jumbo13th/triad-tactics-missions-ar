@@ -1,7 +1,7 @@
 $grp Vehicle : "{259EE7B78C51B624}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469.et" {
  UAZ1 {
   components {
-   LL_VehicleSquadLinkComponent "{6AEB45675AAB1882}" {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
     m_sGroupName "RF_PL1"
    }
   }
@@ -10,7 +10,7 @@ $grp Vehicle : "{259EE7B78C51B624}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469.et" {
  }
  UAZ2 {
   components {
-   LL_VehicleSquadLinkComponent "{6AEB4568E3B72465}" {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
     m_sGroupName "RF_PL2"
    }
   }
@@ -932,7 +932,7 @@ $grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/Restri
 $grp Vehicle : "{C012BB3488BEA0C2}Prefabs/Vehicles/Wheeled/BTR70/BTR70.et" {
  BTR1 {
   components {
-   LL_VehicleSquadLinkComponent "{6AEB4569A62FD6B9}" {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
     m_sGroupName "RF_S1"
    }
   }
@@ -941,7 +941,7 @@ $grp Vehicle : "{C012BB3488BEA0C2}Prefabs/Vehicles/Wheeled/BTR70/BTR70.et" {
  }
  BTR2 {
   components {
-   LL_VehicleSquadLinkComponent "{6AEB456AF01AAF30}" {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
     m_sGroupName "RF_S2"
    }
   }
@@ -950,7 +950,7 @@ $grp Vehicle : "{C012BB3488BEA0C2}Prefabs/Vehicles/Wheeled/BTR70/BTR70.et" {
  }
  BTR3 {
   components {
-   LL_VehicleSquadLinkComponent "{6AEB456BBA953428}" {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
     m_sGroupName "RF_S3"
    }
   }
@@ -961,7 +961,7 @@ $grp Vehicle : "{C012BB3488BEA0C2}Prefabs/Vehicles/Wheeled/BTR70/BTR70.et" {
 $grp Vehicle : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered.et" {
  Ural4320_transport_covered1 {
   components {
-   LL_VehicleSquadLinkComponent "{6AEB456C65CBB96D}" {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
     m_sGroupName "RF_S4"
    }
    SCR_VehicleDustPerWheel "{5476BC43E4910F64}" {
@@ -973,7 +973,7 @@ $grp Vehicle : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_tra
  }
  Ural4320_transport_covered2 {
   components {
-   LL_VehicleSquadLinkComponent "{6AEB456D05D4A0CF}" {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
     m_sGroupName "RF_S5"
    }
    SCR_VehicleDustPerWheel "{5476BC43E4910F64}" {
@@ -991,7 +991,7 @@ $grp Vehicle : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_tra
  }
  Ural4320_transport_covered3 {
   components {
-   LL_VehicleSquadLinkComponent "{6AEB456E1F1D0F28}" {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
     m_sGroupName "RF_S6"
    }
    SCR_VehicleDustPerWheel "{5476BC43E4910F64}" {
@@ -1009,7 +1009,7 @@ $grp Vehicle : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_tra
  }
  Ural4320_transport_covered4 {
   components {
-   LL_VehicleSquadLinkComponent "{6AEB456F1DDCC494}" {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
     m_sGroupName "RF_S7"
    }
    SCR_VehicleDustPerWheel "{5476BC43E4910F64}" {

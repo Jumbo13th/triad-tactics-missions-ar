@@ -1,0 +1,178 @@
+$grp GenericEntity : "{1DB9C9CAEA70E7E5}PrefabsEditable/Auto/Props/Military/Fortification/E_BarbedTape_KnifeRest.et" {
+ {
+  coords 2488.402 253.881 9657.429
+  angles 0.039 2.492 -0.894
+ }
+ {
+  coords 2488.115 253.877 9650.832
+  angles 0.039 2.492 -0.894
+ }
+ {
+  coords 2504.949 254.527 9685.961
+  angles 3.705 41.368 -1.501
+ }
+ {
+  coords 2507.485 254.674 9688.841
+  angles 1.935 41.352 0.511
+ }
+ {
+  coords 2542.247 255.873 9686.132
+  angles -4.333 -51.423 -4.585
+ }
+ {
+  coords 2554.058 256.543 9678.514
+  angles -1.682 -41.158 -3.28
+ }
+ {
+  coords 2494.972 254.749 9613.996
+  angles 1.789 88.369 -0.051
+ }
+ {
+  coords 2498.839 254.883 9614.106
+  angles 2.683 88.368 -0.076
+ }
+ {
+  coords 2503.032 255.06 9614.226
+  angles 1.764 88.383 -0.945
+ }
+ {
+  coords 2507.49 255.234 9614.352
+  angles 1.789 88.383 -0.051
+ }
+ {
+  coords 2511.404 255.325 9614.462
+  angles 1.789 88.383 -0.051
+ }
+ {
+  coords 2523.813 254.6 9682.36
+  angles -0.09 -95.802 -0.891
+ }
+ {
+  coords 2542.868 255.88 9645.739
+  angles -0.885 0.097 -6.243
+ }
+ {
+  coords 2542.861 255.96 9641.739
+  angles -0.886 0.097 -5.357
+ }
+ {
+  coords 2542.854 256.022 9637.762
+  angles -0.886 0.097 -5.357
+ }
+ {
+  coords 2538.834 255.68 9635.474
+  angles 4.538 66.081 -2.984
+ }
+ {
+  coords 2535.13 255.403 9633.831
+  angles 3.725 66.119 -2.623
+ }
+ {
+  coords 2549.422 256.454 9633.214
+  angles -2.14 -30.707 -1.85
+ }
+ {
+  coords 2547.611 256.322 9636.262
+  angles -2.14 -30.707 -1.85
+ }
+ {
+  coords 2545.718 256.183 9639.449
+  angles -2.14 -30.707 -1.85
+ }
+}
+StaticModelEntity : "{24F819D251467B5C}PrefabsEditable/Auto/Structures/Military/Camps/TentUSSR_01/E_TentUSSR_01_camonet_foundation.et" {
+ coords 2503.058 254.994 9623.493
+ angles 0 -91.616 0
+}
+GenericEntity : "{4885DEA01D687DB3}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_Bunker_S_USSR_01.et" {
+ coords 2540.752 255.495 9656.15
+ angles 0 -91.387 0
+}
+$grp StaticModelEntity : "{571E92E7B51831C9}PrefabsEditable/Auto/Props/Military/Fortification/E_CzechHedgehog_01_painted.et" {
+ {
+  coords 2502.262 0 9657.471
+  angles 0 0 -0.895
+ }
+ {
+  coords 2506.627 0 9653.53
+  angles 0 0 -0.895
+ }
+ {
+  coords 2517.86 0 9668.541
+ }
+ {
+  coords 2522.756 0 9677.687
+  angles 0.895 0 0
+ }
+ {
+  coords 2518.604 0 9687.214
+  angles 0.895 0 0
+ }
+ {
+  coords 2525.636 0.001 9619.121
+  angles -2.683 0.042 -0.896
+ }
+ {
+  coords 2519.819 0 9626.565
+  angles -0.895 0.014 -0.895
+ }
+ {
+  coords 2524.604 0 9635.637
+  angles -0.895 0.014 -0.895
+ }
+}
+StaticModelEntity : "{5B0B219709C92035}PrefabsEditable/Auto/Structures/Military/Camps/TentUSSR_01/E_TentUSSR_01_foundation.et" {
+ coords 2534.25 255.52 9642.899
+ angles 0 -86.884 0
+}
+SCR_DestructibleBuildingEntity : "{5D6D34810978F2D9}Prefabs/Structures/Houses/Village/Larger buildings/Brickbuilding01.et" {
+ coords 2717.604 0.003 10048.837
+ angles 0 -111.45 0
+}
+$grp StaticModelEntity : "{732A335C72D8ADE2}Prefabs/Props/Military/Sandbags/Sandbag_01_bunker_burlap_foundation.et" {
+ {
+  coords 2516.726 255.808 9614.211
+  angles 0 166.098 0
+ }
+ {
+  coords 2488.335 254.856 9620.269
+  angles 0 -173.436 0
+ }
+}
+$grp GenericEntity : "{9C13C175AB00BCA8}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_GuardTower_S_USSR_01.et" {
+ {
+  coords 2513.141 254.782 9684.032
+ }
+ {
+  coords 2486.983 254.277 9644.874
+  angles 0 -60.022 0
+ }
+}
+$grp GenericEntity : "{ACA8E717A7226E72}Prefabs/Compositions/Misc/FreeRoamBuilding/Emplacement_AA_MG_USSR_NSV_SPP.et" {
+ {
+  coords 2486.82 253.845 9674.47
+  angles 0 -50.088 0
+ }
+ {
+  coords 2546.708 256.515 9682.015
+  angles 0 27.544 0
+ }
+ {
+  coords 2550.342 256.487 9627.711
+  angles 0 95.341 0
+ }
+}
+$grp GenericEntity : "{E1721BBF5A1ABD24}PrefabsEditable/Auto/Props/Military/Fortification/E_BarbedTape_Coil.et" {
+ {
+  coords 2514.796 0 9660.021
+  angles 0.895 -0.014 -0.895
+ }
+ {
+  coords 2513.405 0 9658.913
+  angles 0 -0.014 0
+ }
+}
+StaticModelEntity : "{E6AE368A342034CB}PrefabsEditable/Auto/Props/Military/Fortification/E_CzechHedgehog_01_rusty.et" {
+ coords 2479.108 0 9653.7
+ angles 0 0 -0.895
+}
