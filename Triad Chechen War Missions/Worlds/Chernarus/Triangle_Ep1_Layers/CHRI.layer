@@ -115,9 +115,9 @@ $grp Turret : "{66B35D82EB9B4E28}Prefabs/Weapons/Tripods/6T7/Deployable_Tripod_6
 SCR_AIGroup CH_S09 : "{6AE8F97665C8ADE2}Prefabs/Groups/INDFOR/TCW_Group_ChRI_Snipers.et" {
  components {
   LL_GroupCallsign "{6870B990EE2C330C}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 6
+   m_iCompany 1
+   m_iPlatoon 0
+   m_iSquad 1
   }
  }
  coords 784.675 369.719 12044.964
@@ -142,7 +142,7 @@ $grp SCR_AIGroup : "{6AE8F976839ABFEC}Prefabs/Groups/INDFOR/TCW_Group_ChRI_Plato
   components {
    LL_GroupCallsign "{BE63781D7DE71E7C}" {
     m_iCompany 0
-    m_iPlatoon 1
+    m_iPlatoon 2
     m_iSquad 0
    }
   }
@@ -155,8 +155,8 @@ $grp SCR_AIGroup : "{6AE8F9768883EAB2}Prefabs/Groups/INDFOR/TCW_Group_ChRI_Rifle
   components {
    LL_GroupCallsign "{C6665B35870B6D8C}" {
     m_iCompany 0
-    m_iPlatoon 0
-    m_iSquad 1
+    m_iPlatoon 1
+    m_iSquad 0
    }
   }
   coords 113.334 419.673 10383.356
@@ -166,8 +166,8 @@ $grp SCR_AIGroup : "{6AE8F9768883EAB2}Prefabs/Groups/INDFOR/TCW_Group_ChRI_Rifle
   components {
    LL_GroupCallsign "{EE3CA460EABFB63E}" {
     m_iCompany 0
-    m_iPlatoon 0
-    m_iSquad 2
+    m_iPlatoon 1
+    m_iSquad 1
    }
   }
   coords 104.369 418.81 10395.061
@@ -177,8 +177,8 @@ $grp SCR_AIGroup : "{6AE8F9768883EAB2}Prefabs/Groups/INDFOR/TCW_Group_ChRI_Rifle
   components {
    LL_GroupCallsign "{45B8BFCB5314332A}" {
     m_iCompany 0
-    m_iPlatoon 0
-    m_iSquad 3
+    m_iPlatoon 1
+    m_iSquad 2
    }
   }
   coords 93.74 417.19 10409.125
@@ -188,8 +188,8 @@ $grp SCR_AIGroup : "{6AE8F9768883EAB2}Prefabs/Groups/INDFOR/TCW_Group_ChRI_Rifle
   components {
    LL_GroupCallsign "{C6665B35870B6D8C}" {
     m_iCompany 0
-    m_iPlatoon 1
-    m_iSquad 1
+    m_iPlatoon 3
+    m_iSquad 0
    }
   }
   coords 827.329 375.401 11991.437
@@ -199,8 +199,8 @@ $grp SCR_AIGroup : "{6AE8F9768883EAB2}Prefabs/Groups/INDFOR/TCW_Group_ChRI_Rifle
   components {
    LL_GroupCallsign "{EE3CA460EABFB63E}" {
     m_iCompany 0
-    m_iPlatoon 1
-    m_iSquad 2
+    m_iPlatoon 3
+    m_iSquad 1
    }
   }
   coords 816.196 374.086 12005.026
@@ -210,8 +210,8 @@ $grp SCR_AIGroup : "{6AE8F9768883EAB2}Prefabs/Groups/INDFOR/TCW_Group_ChRI_Rifle
   components {
    LL_GroupCallsign "{45B8BFCB5314332A}" {
     m_iCompany 0
-    m_iPlatoon 1
-    m_iSquad 3
+    m_iPlatoon 3
+    m_iSquad 2
    }
   }
   coords 805.063 372.788 12018.687
@@ -221,8 +221,8 @@ $grp SCR_AIGroup : "{6AE8F9768883EAB2}Prefabs/Groups/INDFOR/TCW_Group_ChRI_Rifle
   components {
    LL_GroupCallsign "{B161A3BD68511A6D}" {
     m_iCompany 0
-    m_iPlatoon 1
-    m_iSquad 4
+    m_iPlatoon 3
+    m_iSquad 3
    }
   }
   coords 776.602 367.971 12058.805
@@ -232,9 +232,9 @@ $grp SCR_AIGroup : "{6AE8F9768883EAB2}Prefabs/Groups/INDFOR/TCW_Group_ChRI_Rifle
 SCR_AIGroup CH_S08 : "{6AE9B5D7C5FBF098}Prefabs/Groups/INDFOR/TCW_Group_ChRI_MGSquad.et" {
  components {
   LL_GroupCallsign "{7A8F74B0B489646F}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 5
+   m_iCompany 1
+   m_iPlatoon 0
+   m_iSquad 0
   }
  }
  coords 794.779 371.48 12031.697
@@ -244,8 +244,8 @@ SCR_AIGroup CH_S04 : "{6AE9E854DD441ABE}Prefabs/Groups/INDFOR/TCW_Group_ChRI_ATS
  components {
   LL_GroupCallsign "{F260968749754CE9}" {
    m_iCompany 0
-   m_iPlatoon 0
-   m_iSquad 4
+   m_iPlatoon 1
+   m_iSquad 3
   }
  }
  coords 82.762 415.256 10423.556

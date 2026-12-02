@@ -1,0 +1,168 @@
+GenericEntity LopatinoCapture : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneCapture.et" {
+ components {
+  LL_TriggerZoneCapture "{69BB4EC6DDE48C6F}" {
+   m_bBroadcastMessage 0
+   m_sMessage "Отряды ЧРИ захватили центр Лопатино"
+   m_sZoneEntityName "LopatinoTrigger"
+   m_sZoneDisplayName "центр Лопатино"
+   m_sAttackerFaction "CHRI"
+   m_sDefenderFaction "RF90"
+   m_aFlagNames {
+    "LopatinoFlag1"
+   }
+   m_fStatPoints 10
+   m_fStatMaxPerPlayer 1
+   m_aConditions {
+    LL_TriggerFactionCondition "{67771300F5114EF3}" {
+     m_sFaction "CHRI"
+     m_sVersusFaction "RF90"
+     m_fVersusMultiplier 3
+    }
+    LL_TriggerFactionCondition "{FDB261E5F609011B}" {
+     m_sFaction "CHRI"
+     m_iVersusNumber 1
+    }
+   }
+   m_fHoldSeconds 120
+  }
+ }
+ coords 3064.813 276.436 9737.926
+ angles 1.779 -0.139 -4.469
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ LossesRF90 {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Федеральные войска понесли критические потери. Победа ЧРИ"
+    m_sFactionKey "RF90"
+    m_iThreshold 3
+   }
+  }
+  coords 2568.132 257.879 9658.768
+ }
+ LossesCHRI {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Отряды ЧРИ понесли критические потери. Победа федеральных войск"
+    m_sFactionKey "CHRI"
+    m_iThreshold 5
+   }
+  }
+  coords 2570.132 257.879 9658.768
+ }
+}
+GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время эпизода истекло. Отряды ЧРИ не выполнили задачу. Победа федеральных войск"
+   m_iSeconds 3600
+  }
+ }
+ coords 2572.132 257.879 9658.768
+}
+PolylineShapeEntity LopatinoTrigger : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
+ components {
+  LL_MapZoneComponent "{699CA7457093C9DF}" {
+   m_FillColor 0.851 0.553 0 0.392
+   m_OutlineColor 0.851 0.553 0 1
+   m_fOutlineWidth 7
+   m_bLineMode 0
+  }
+  LL_StatZoneComponent "{DBC447A892A95090}" {
+  }
+ }
+ coords 2729.894 257.879 9994.009
+ Points {
+  ShapePoint "{6B03603D21894F1A}" {
+   Position 11.957 16.121 -10.79
+  }
+  ShapePoint "{6B036024C2BD6EBE}" {
+   Position 1.101 16.121 -42.438
+  }
+  ShapePoint "{6B036024C1D7AD3E}" {
+   Position -28.591 16.058 -26.854
+  }
+  ShapePoint "{6B036024DF842105}" {
+   Position -22.758 16.121 14.53
+  }
+  ShapePoint "{6B036024DE51F511}" {
+   Position -23.646 16.121 36.027
+  }
+  ShapePoint "{6B036024DC98CE36}" {
+   Position 7.589 15.809 49.968
+  }
+  ShapePoint "{6B036024DB8B3476}" {
+   Position 13.456 16.121 16.615
+  }
+ }
+ IsClosed 1
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ RF90Supremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа федеральных войск. Создан четырёхкратный перевес численности над отрядами ЧРИ"
+    m_sFactionKey "RF90"
+    m_sVersusFaction "CHRI"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 2574.132 257.879 9658.768
+ }
+ CHRISupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа ЧРИ. Создан четырёхкратный перевес численности над федеральными войсками"
+    m_sFactionKey "CHRI"
+    m_sVersusFaction "RF90"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 2576.132 257.879 9658.768
+ }
+}
+SCR_DestructibleBuildingEntity : "{5D6D34810978F2D9}Prefabs/Structures/Houses/Village/Larger buildings/Brickbuilding01.et" {
+ coords 2712.982 0.106 10048.585
+ angles 0 -112.945 0
+}
+GenericEntity LopatinoFlag1 : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ coords 2719.743 274 9993.839
+}
+GenericEntity SupplyDestroyed : "{C30939E43230ED0F}Prefabs/Triggers/LL_Trigger_Destroy.et" {
+ components {
+  LL_TriggerDestroy "{69BD22C391CCC3CE}" {
+   m_bBroadcastMessage 0
+   m_sMessage "Колонна снабжения в Лопатино уничтожена"
+   m_aTargets {
+    LL_TriggerDestroyTarget "{353E7FA16D34C74C}" {
+     m_sEntityName "SupplyFuel1"
+     m_sDisplayName "Топливозаправщик 1"
+     m_bClickable 1
+    }
+    LL_TriggerDestroyTarget "{7746C594142C7730}" {
+     m_sEntityName "SupplyFuel2"
+     m_sDisplayName "Топливозаправщик 2"
+     m_bClickable 1
+    }
+    LL_TriggerDestroyTarget "{E262B3EFDEF8C595}" {
+     m_sEntityName "SupplyFuel3"
+     m_sDisplayName "Топливозаправщик 3"
+     m_bClickable 1
+    }
+    LL_TriggerDestroyTarget "{D60576023528BCF6}" {
+     m_sEntityName "SupplyAmmo1"
+     m_sDisplayName "Машина с боеприпасами 1"
+     m_bClickable 1
+    }
+    LL_TriggerDestroyTarget "{1B53CE0192B96FFC}" {
+     m_sEntityName "SupplyAmmo2"
+     m_sDisplayName "Машина с боеприпасами 2"
+     m_bClickable 1
+    }
+   }
+   m_fStatPoints 10
+   m_fStatMaxPerPlayer 1
+  }
+ }
+ coords 2566.132 257.879 9658.768
+}

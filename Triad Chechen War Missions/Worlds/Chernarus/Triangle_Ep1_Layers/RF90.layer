@@ -135,9 +135,6 @@ $grp SCR_AIGroup : "{6AE8F97691853F5B}Prefabs/Groups/OPFOR/TCW_Group_RF90_RifleS
   }
   coords 2630.243 259.192 9569.835
   angles 0 18.533 0
-  m_aUnitPrefabSlots +{
-   "{6AE8F976E6E6D759}Prefabs/Characters/Factions/OPFOR/RF/90s/TCW_Character_RF90_Rifleman.et"
-  }
  }
 }
 SCR_AIGroup RF_S4 : "{6AE9B5D73A22BB90}Prefabs/Groups/OPFOR/TCW_Group_RF90_MGSquad.et" {
