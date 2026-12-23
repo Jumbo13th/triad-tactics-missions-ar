@@ -1,0 +1,21 @@
+SCR_ChimeraCharacter : "{6B2B1DE0551B8CB3}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Likvidator.et" {
+ ID "520EC961A090BE1E"
+ components {
+  ActionsManagerComponent "{520EA1D2F659CE02}" {
+   additionalActions {
+    TCM_IdentifyKillerAction "{6B3220421F7DFB8E}" {
+     ParentContextList {
+      "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6B324C48DE2F0AFC}" {
+      Name "Опознать киллера"
+     }
+     VisibilityRange 2
+     Duration 4
+    }
+   }
+  }
+  TCM_KillerComponent "{6B329CDC255E420D}" {
+  }
+ }
+}

@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{89D1206868878F5C}Assets/Vegetation/_Polyplanes/polyplane_Betula_nana_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

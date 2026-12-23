@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{D86BD3F35221A6DB}Assets/Vegetation/Bush/Corylus_Avellana/Data/b_corylus_avellana_atlas_MLOD_BCR.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{5D49EE4F86FBDE34}Assets/Vegetation/_Polyplanes/polyplane_Urtica_dioica_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{CD55F507F39BB3C7}Assets/Vegetation/Debris/Leaves/Data/FallenLeaves_01_MLOD_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

@@ -1,0 +1,5 @@
+Grass : "{4CCA2FAC8DFB85F2}Assets/Clutter/Procedural/cp_grass_01_aut.emat" {
+ Color 0.62 0.55 0.42 1
+ SatMapLerp 0
+ Plants 5
+}

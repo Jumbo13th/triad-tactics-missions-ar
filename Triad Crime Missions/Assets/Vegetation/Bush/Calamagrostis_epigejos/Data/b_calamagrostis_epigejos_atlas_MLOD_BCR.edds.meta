@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{797F7EBA29F93E2D}Assets/Vegetation/Bush/Calamagrostis_epigejos/Data/b_calamagrostis_epigejos_atlas_MLOD_BCR.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

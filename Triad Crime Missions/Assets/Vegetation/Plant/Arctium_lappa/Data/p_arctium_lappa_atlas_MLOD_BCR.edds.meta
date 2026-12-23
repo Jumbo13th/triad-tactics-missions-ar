@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{8B4C635121109C36}Assets/Vegetation/Plant/Arctium_lappa/Data/p_arctium_lappa_atlas_MLOD_BCR.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{33BE4BD79726FAB4}Assets/Decals/Concrete/ConcretePanels/Data/ConcretePanelRow_01_BCR.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

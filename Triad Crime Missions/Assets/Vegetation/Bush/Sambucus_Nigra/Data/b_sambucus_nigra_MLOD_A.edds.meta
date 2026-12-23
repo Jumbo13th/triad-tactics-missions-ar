@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{9935D50E9A434BE2}Assets/Vegetation/Bush/Sambucus_Nigra/Data/b_sambucus_nigra_MLOD_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

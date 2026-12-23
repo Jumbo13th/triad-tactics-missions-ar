@@ -1,0 +1,51 @@
+GenericEntity LossesOPG_UDARNIK : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ components {
+  LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+   m_sMessage "«Ударник» понёс критические потери. Победа Каменских"
+   m_sFactionKey "OPG_UDARNIK"
+   m_iThreshold 3
+  }
+ }
+ coords 6700 20 3700
+}
+GenericEntity LossesOPG_KAMENSKIE : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ components {
+  LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+   m_sMessage "Каменские понесли критические потери. Победа «Ударника»"
+   m_sFactionKey "OPG_KAMENSKIE"
+   m_iThreshold 5
+  }
+ }
+ coords 6701 20 3700
+}
+GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время эпизода истекло. Киллеры мертвы и не опознаны. Победа «Ударника»"
+   m_iSeconds 3600
+  }
+ }
+ coords 6702 20 3700
+}
+GenericEntity OPG_UDARNIKSupremacy : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ components {
+  LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+   m_sMessage "Победа «Ударника». Создан четырёхкратный перевес численности над Каменскими"
+   m_sFactionKey "OPG_UDARNIK"
+   m_sVersusFaction "OPG_KAMENSKIE"
+   m_fSupremacyRatio 4
+  }
+ }
+ coords 6703 20 3700
+}
+GenericEntity OPG_KAMENSKIESupremacy : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ components {
+  LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+   m_sMessage "Победа Каменских. Создан четырёхкратный перевес численности над «Ударником»"
+   m_sFactionKey "OPG_KAMENSKIE"
+   m_sVersusFaction "OPG_UDARNIK"
+   m_fSupremacyRatio 4
+  }
+ }
+ coords 6704 20 3700
+}

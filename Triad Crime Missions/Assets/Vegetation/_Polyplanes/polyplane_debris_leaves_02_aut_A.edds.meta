@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{5D69D9C77BE0BBFB}Assets/Vegetation/_Polyplanes/polyplane_debris_leaves_02_aut_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

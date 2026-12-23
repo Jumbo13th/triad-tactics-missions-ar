@@ -383,3 +383,47 @@ Links:
 - [Tactical Flava - TIGR](https://reforger.armaplatform.com/workshop/DEADC0DE00000003)
 - [Tactical Flava - HMMWV](https://reforger.armaplatform.com/workshop/DEADC0DE00000005)
 - [Tactical Flava - M-ATV](https://reforger.armaplatform.com/workshop/DEADC0DE00000006)
+
+---
+
+## Triad Crime Missions
+
+Workshop: [Triad Crime Missions](https://reforger.armaplatform.com/workshop/6B32000FB384D05D)
+
+### Kolguyev Mission Requirements
+
+Kolguyev is the vanilla `Cain` map, so the map itself needs no addon. The series «Жмурки»
+(`Zhmurki_Ep1…3`) runs there and requires the following addons in addition to Triad Crime Missions itself:
+
+```json
+[
+	{
+		"modId": "69FF2C2B633BBC25",
+		"name": "Triad Tactics Core",
+		"version": "1.0.7"
+	},
+	{
+		"modId": "6B295EF55148E972",
+		"name": "Triad Crime Factions",
+		"version": "1.0.0"
+	},
+	{
+		"modId": "694939A858760534",
+		"name": "vaz_2109",
+		"version": "1.0.36"
+	},
+	{
+		"modId": "6AA2BDD9992DFE35",
+		"name": "PLG Four Seasons",
+		"version": "1.9.10"
+	}
+]
+```
+
+All of them are dependencies of Triad Crime Missions, so they download with it.
+
+Links:
+- [Triad Tactics Core](https://reforger.armaplatform.com/workshop/69FF2C2B633BBC25)
+- [Triad Crime Factions](https://reforger.armaplatform.com/workshop/6B295EF55148E972)
+- [vaz_2109](https://reforger.armaplatform.com/workshop/694939A858760534)
+- [PLG Four Seasons](https://reforger.armaplatform.com/workshop/6AA2BDD9992DFE35)

@@ -1,0 +1,102 @@
+SCR_AIGroup KMN_HQ : "{6B2B1DE0EC389ACE}Prefabs/Groups/INDFOR/TCF_Group_KMN_Mikhalych.et" {
+ components {
+  LL_GroupCallsign "{6B3217B460806EC2}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 0
+  }
+ }
+ coords 11921 6.781 10609
+ angles 0 90 0
+ m_aUnitPrefabSlots {
+  "{6B322C585AD96430}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCM_Character_KMN_Mikhalych.et" "{6B2B1DE080A8A07A}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Simon.et" "{6B2B1DE0FB8C5203}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Seryoga.et" "{6B2B1DE098B6A5FB}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Advokat.et" "{6B2B1DE00FFA0A33}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Kassir.et"
+ }
+}
+SCR_AIGroup KMN_OHR : "{6B2B1DE0C05BC55D}Prefabs/Groups/INDFOR/TCF_Group_KMN_Okhrana.et" {
+ components {
+  LL_GroupCallsign "{6B3218584E9C7E8F}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 1
+  }
+ }
+ coords 11899.847 8.168 10612.545
+ angles 0 90 0
+}
+SCR_AIGroup KMN_BR1 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
+ components {
+  LL_GroupCallsign "{6B32F315FB57CA25}" {
+   m_iCompany 0
+   m_iPlatoon 1
+   m_iSquad 0
+  }
+ }
+ coords 11901.969 6.439 10766.75
+ angles 0 30 0
+}
+SCR_AIGroup KMN_BR2 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
+ components {
+  LL_GroupCallsign "{6B32BF1AEA59ECA1}" {
+   m_iCompany 0
+   m_iPlatoon 1
+   m_iSquad 1
+  }
+ }
+ coords 11784.39 33.744 10440.794
+ angles 0 -120 0
+}
+SCR_AIGroup KMN_BR3 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
+ components {
+  LL_GroupCallsign "{6B3200B88E4C187D}" {
+   m_iCompany 0
+   m_iPlatoon 1
+   m_iSquad 2
+  }
+ }
+ coords 11948.031 7.406 10466.75
+ angles 0 150 0
+}
+SCR_AIGroup KMN_BR4 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
+ components {
+  LL_GroupCallsign "{6B32AB7CCFDDF1C9}" {
+   m_iCompany 0
+   m_iPlatoon 2
+   m_iSquad 0
+  }
+ }
+ coords 12058.5 2.156 10603
+ angles 0 0 0
+}
+SCR_AIGroup KMN_BR5 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
+ components {
+  LL_GroupCallsign "{6B320C56B3DA1ABD}" {
+   m_iCompany 0
+   m_iPlatoon 2
+   m_iSquad 1
+  }
+ }
+ coords 12026.5 2.844 10892
+ angles 0 0 0
+}
+SCR_AIGroup KMN_ZV1 : "{6B2B1DE0116D5E04}Prefabs/Groups/INDFOR/TCF_Group_KMN_Zveno.et" {
+ components {
+  LL_GroupCallsign "{6B32CE74AF94B00B}" {
+   m_iCompany 0
+   m_iPlatoon 3
+   m_iSquad 0
+  }
+ }
+ coords 12081 2.188 10407
+ angles 0 90 0
+}
+SCR_AIGroup KMN_ZV2 : "{6B2B1DE0116D5E04}Prefabs/Groups/INDFOR/TCF_Group_KMN_Zveno.et" {
+ components {
+  LL_GroupCallsign "{6B32FF036EE86F16}" {
+   m_iCompany 0
+   m_iPlatoon 3
+   m_iSquad 1
+  }
+ }
+ coords 11823 11.086 10641.732
+ angles 0 60 0
+}

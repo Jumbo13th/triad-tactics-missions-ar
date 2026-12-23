@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{1BE54B214455D139}Assets/Vegetation/Plant/Artemisia_Vulgaris/Data/p_artemisia_vulgaris_atlas_MLOD_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

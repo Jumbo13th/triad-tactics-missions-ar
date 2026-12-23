@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{0BCCFC6E0ABF21EE}Assets/Vegetation/Bush/Salix_Cinerea/Data/b_salix_cinerea_MLOD_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

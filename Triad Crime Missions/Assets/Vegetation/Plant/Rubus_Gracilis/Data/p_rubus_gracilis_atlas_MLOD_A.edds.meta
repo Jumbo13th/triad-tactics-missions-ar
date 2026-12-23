@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{7303EEBCE7E95B29}Assets/Vegetation/Plant/Rubus_Gracilis/Data/p_rubus_gracilis_atlas_MLOD_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

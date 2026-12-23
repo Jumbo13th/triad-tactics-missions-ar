@@ -1,0 +1,406 @@
+SCR_EditorRestrictionZoneEntity MVD_Freeze_West1 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ coords 10434.522 124.656 10336.75
+}
+SCR_EditorRestrictionZoneEntity MVD_Freeze_West2 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ coords 10507.379 126.243 10365.941
+}
+SCR_EditorRestrictionZoneEntity MVD_Freeze_Coast1 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ coords 10751.654 4.02 9775.503
+}
+SCR_EditorRestrictionZoneEntity MVD_Freeze_Coast2 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ coords 10806.942 2.032 9783.002
+}
+SCR_AIGroup MVD_HQ : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
+ components {
+  LL_GroupCallsign "{6B3207E282DED4E6}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 0
+  }
+ }
+ coords 10483.499 126.248 10365.193
+ angles 0 -18.818 0
+ m_aUnitPrefabSlots {
+  "{6B295E57600E0BA4}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_UBOP_Senior.et" "{6B295E5740D6247D}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_UBOP_CID_2.et"
+ }
+}
+Vehicle MVD_HQ_CAR1 : "{2118FED2857B5B22}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Ash.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_HQ"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ВАЗ-2109"
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10482.456 126.363 10369.804
+ angles 0.486 71.182 0.259
+}
+SCR_AIGroup MVD_SOBR1 : "{6B295E575C9B0036}Prefabs/Groups/BLUFOR/TCF_Group_MVD_SOBR.et" {
+ components {
+  LL_GroupCallsign "{6B32A6E987519189}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 1
+  }
+ }
+ coords 10534.118 126.092 10378.167
+ angles 0 -10.266 0
+}
+Vehicle MVD_SOBR1_CAR1 : "{780FA841BFE4077F}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_CIV_grey.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_SOBR1"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10537.099 126.079 10381.349
+ angles -0.597 79.734 -0.212
+}
+SCR_AIGroup MVD_OMON1 : "{6B295ECF24290020}Prefabs/Groups/BLUFOR/TCF_Group_MVD_OMON.et" {
+ components {
+  LL_GroupCallsign "{6B32340010181EC4}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 2
+  }
+ }
+ coords 10433.779 125.619 10343.527
+ angles 0 -27.491 0
+}
+Vehicle MVD_OMON1_CAR1 : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_OMON1"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10435.407 125.671 10347.981
+ angles -0.373 62.509 0
+}
+SCR_AIGroup MVD_OMON2 : "{6B295ECF24290020}Prefabs/Groups/BLUFOR/TCF_Group_MVD_OMON.et" {
+ components {
+  LL_GroupCallsign "{6B32EA3AE47B37FE}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 3
+  }
+ }
+ coords 10415.893 125.976 10331.67
+ angles 0 -36.536 0
+}
+Vehicle MVD_OMON2_CAR1 : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_OMON2"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10416.8 125.946 10336.325
+ angles -1.346 53.464 0.051
+}
+SCR_AIGroup MVD_RUBOP1 : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
+ components {
+  LL_GroupCallsign "{6B32DB55AF17338F}" {
+   m_iCompany 0
+   m_iPlatoon 1
+   m_iSquad 0
+  }
+ }
+ coords 10512.32 125.884 10371.249
+ angles 0 -10.072 0
+}
+Vehicle MVD_RUBOP1_CAR1 : "{54C3CC22DEBD57BE}Prefabs/Vehicles/Wheeled/S105/S105_beige.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_RUBOP1"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10516.541 126.248 10377.59
+ angles -0.026 79.712 -0.047
+}
+Vehicle MVD_RUBOP1_CAR2 : "{E6C08F22CB673453}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Onyx.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_RUBOP1"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ВАЗ-2109"
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10510.014 126.298 10376.433
+ angles -0.603 80.131 -0.203
+}
+SCR_AIGroup MVD_PPS1 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PPS.et" {
+ components {
+  LL_GroupCallsign "{6B32C13B29B13E6F}" {
+   m_iCompany 0
+   m_iPlatoon 1
+   m_iSquad 1
+  }
+ }
+ coords 10403.925 125.98 10317.554
+ angles 0 -41.288 0
+}
+Vehicle MVD_PPS1_CAR1 : "{63880E311299A016}Prefabs/Vehicles/Wheeled/S105/S105_white.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_PPS1"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10400.896 126.608 10323.277
+ angles -2.047 48.712 0.039
+}
+SCR_AIGroup MVD_SN : "{6B295E57D03633E3}Prefabs/Groups/BLUFOR/TCF_Group_MVD_SOBR_Snaypery.et" {
+ components {
+  LL_GroupCallsign "{6B32DCF134513681}" {
+   m_iCompany 0
+   m_iPlatoon 1
+   m_iSquad 2
+  }
+ }
+ coords 10463.746 125.902 10359.173
+ angles 0 -26.711 0
+}
+Vehicle MVD_SN_CAR1 : "{A1CD41DFE0C93CAD}Prefabs/Vehicles/Wheeled/S105/S105_darkbrown.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_SN"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10463.024 125.947 10361.72
+ angles 1.325 63.289 0.066
+}
+SCR_AIGroup MVD_SOBR2 : "{6B295E575C9B0036}Prefabs/Groups/BLUFOR/TCF_Group_MVD_SOBR.et" {
+ components {
+  LL_GroupCallsign "{6B32DD01063A614A}" {
+   m_iCompany 0
+   m_iPlatoon 2
+   m_iSquad 0
+  }
+ }
+ coords 10832.46 2.007 9786.464
+ angles 0 168.365 0
+}
+Vehicle MVD_SOBR2_CAR1 : "{780FA841BFE4077F}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_CIV_grey.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_SOBR2"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10829.536 2.014 9783.309
+ angles 0.676 78.365 0.071
+}
+SCR_AIGroup MVD_OMON3 : "{6B295ECF24290020}Prefabs/Groups/BLUFOR/TCF_Group_MVD_OMON.et" {
+ components {
+  LL_GroupCallsign "{6B325E4573EB18EE}" {
+   m_iCompany 0
+   m_iPlatoon 2
+   m_iSquad 1
+  }
+ }
+ coords 10752.883 2.969 9769.157
+ angles 0 -172.986 0
+}
+Vehicle MVD_OMON3_CAR1 : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_OMON3"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10749.104 3.016 9767.103
+ angles -0.336 97.014 0.094
+}
+SCR_AIGroup MVD_RUBOP2 : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
+ components {
+  LL_GroupCallsign "{6B32D10BE77BC787}" {
+   m_iCompany 0
+   m_iPlatoon 2
+   m_iSquad 2
+  }
+ }
+ coords 10806.86 2.052 9779.804
+ angles 0 159.198 0
+}
+Vehicle MVD_RUBOP2_CAR1 : "{8000A0F649FB4B0D}Prefabs/Vehicles/Wheeled/S105/S105_darkred.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_RUBOP2"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10809.157 2.073 9777.35
+ angles -0.919 69.803 0.169
+}
+Vehicle MVD_RUBOP2_CAR2 : "{FA1939066D85A1C5}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Pearl.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_RUBOP2"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ВАЗ-2109"
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10802.955 2.187 9774.997
+ angles -1.12 68.998 -0.45
+}
+SCR_AIGroup MVD_RUBOP3 : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
+ components {
+  LL_GroupCallsign "{6B32970DFCA3A08B}" {
+   m_iCompany 0
+   m_iPlatoon 2
+   m_iSquad 3
+  }
+ }
+ coords 10783.405 2.559 9770.7
+ angles 0 165.407 0
+}
+Vehicle MVD_RUBOP3_CAR1 : "{A1CD41DFE0C93CAD}Prefabs/Vehicles/Wheeled/S105/S105_darkbrown.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_RUBOP3"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10785.136 2.561 9768.63
+ angles -1.163 73.132 -0.338
+}
+Vehicle MVD_RUBOP3_CAR2 : "{E6C08F22CB673453}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Onyx.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_RUBOP3"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ВАЗ-2109"
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10778.962 2.671 9767.026
+ angles -0.877 78.366 0.181
+}
+SCR_AIGroup MVD_PPS2 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PPS.et" {
+ components {
+  LL_GroupCallsign "{6B32ACA0C04F16AC}" {
+   m_iCompany 0
+   m_iPlatoon 3
+   m_iSquad 0
+  }
+ }
+ coords 10729.115 3.094 9771.677
+ angles 0 -173.031 0
+}
+Vehicle MVD_PPS2_CAR1 : "{63880E311299A016}Prefabs/Vehicles/Wheeled/S105/S105_white.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_PPS2"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "MVD"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "MVD"
+  }
+ }
+ coords 10727.322 3.124 9769.378
+ angles 0 96.969 0
+}

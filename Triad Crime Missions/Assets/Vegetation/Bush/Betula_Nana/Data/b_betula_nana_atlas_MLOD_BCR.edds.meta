@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{B1E3A3DB72EB0641}Assets/Vegetation/Bush/Betula_Nana/Data/b_betula_nana_atlas_MLOD_BCR.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

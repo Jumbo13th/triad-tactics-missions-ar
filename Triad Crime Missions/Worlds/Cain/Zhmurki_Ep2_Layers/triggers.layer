@@ -1,0 +1,82 @@
+GenericEntity UdarnikContest : "{2B3F9CB67479CFE7}Prefabs/Triggers/LL_Trigger_ZoneContest.et" {
+ components {
+  LL_TriggerZoneContest "{6A0F2E564940880E}" {
+   m_bBroadcastMessage 0
+   m_sZoneEntityName "Base"
+   m_sZoneDisplayName "посёлок Ударник"
+   m_sAttackerFaction "OPG_UDARNIK"
+   m_sDefenderFaction "MVD"
+   m_aFlagNames {
+    "UdarnikFlag1"
+    "UdarnikFlag2"
+    "UdarnikFlag3"
+   }
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 1
+   m_fCaptureSeconds 60
+  }
+ }
+ coords 4500 60 3560
+}
+GenericEntity LossesOPG_UDARNIK : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ components {
+  LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+   m_sMessage "«Ударник» понёс критические потери. Победа МВД"
+   m_sFactionKey "OPG_UDARNIK"
+   m_iThreshold 5
+  }
+ }
+ coords 4501 60 3560
+}
+GenericEntity LossesMVD : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ components {
+  LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+   m_sMessage "Силы МВД понесли критические потери. Победа «Ударника»"
+   m_sFactionKey "MVD"
+   m_iThreshold 3
+  }
+ }
+ coords 4502 60 3560
+}
+GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время эпизода истекло. Если ОПГ «Ударник» удерживает посёлок, победа «Ударника». Если нет, победа МВД"
+   m_iSeconds 3600
+  }
+ }
+ coords 4503 60 3560
+}
+GenericEntity OPG_UDARNIKSupremacy : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ components {
+  LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+   m_sMessage "Победа «Ударника». Создан четырёхкратный перевес численности над МВД"
+   m_sFactionKey "OPG_UDARNIK"
+   m_sVersusFaction "MVD"
+   m_fSupremacyRatio 4
+  }
+ }
+ coords 4504 60 3560
+}
+GenericEntity MVDSupremacy : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ components {
+  LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+   m_sMessage "Победа МВД. Создан четырёхкратный перевес численности над «Ударником»"
+   m_sFactionKey "MVD"
+   m_sVersusFaction "OPG_UDARNIK"
+   m_fSupremacyRatio 4
+  }
+ }
+ coords 4505 60 3560
+}
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ UdarnikFlag1 {
+  coords 4609.6 40.506 3482.7
+ }
+ UdarnikFlag2 {
+  coords 4508.5 40.352 3543
+ }
+ UdarnikFlag3 {
+  coords 4280 40.156 3568
+ }
+}

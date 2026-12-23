@@ -1,0 +1,55 @@
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ LossesMVD {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Силы МВД понесли критические потери. Победа Каменских"
+    m_sFactionKey "MVD"
+    m_iThreshold 5
+   }
+  }
+  coords 11800 30 10250
+ }
+ LossesOPG_KAMENSKIE {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Каменские понесли критические потери. Победа МВД"
+    m_sFactionKey "OPG_KAMENSKIE"
+    m_iThreshold 3
+   }
+  }
+  coords 11801 30 10250
+ }
+}
+GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время эпизода истекло. Михалыч не опознан. Победа Каменских"
+   m_iSeconds 3600
+  }
+ }
+ coords 11802 30 10250
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ MVDSupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа МВД. Создан четырёхкратный перевес численности над Каменскими"
+    m_sFactionKey "MVD"
+    m_sVersusFaction "OPG_KAMENSKIE"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 11803 30 10250
+ }
+ OPG_KAMENSKIESupremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа Каменских. Создан четырёхкратный перевес численности над МВД"
+    m_sFactionKey "OPG_KAMENSKIE"
+    m_sVersusFaction "MVD"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 11804 30 10250
+ }
+}

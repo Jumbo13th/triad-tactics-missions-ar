@@ -1,0 +1,21 @@
+SCR_ChimeraCharacter : "{6B2B1DE005A33CAF}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Mikhalych.et" {
+ ID "520EC961A090BE1E"
+ components {
+  ActionsManagerComponent "{520EA1D2F659CE02}" {
+   additionalActions {
+    TCM_IdentifyTargetAction "{6B32DD5331B8E847}" {
+     ParentContextList {
+      "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6B32A46FEF28EE2D}" {
+      Name "Опознать Михалыча"
+     }
+     VisibilityRange 2
+     Duration 4
+    }
+   }
+  }
+  TCM_RadioTargetComponent "{6B3217A308217628}" {
+  }
+ }
+}

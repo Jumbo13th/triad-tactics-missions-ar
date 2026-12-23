@@ -1,0 +1,21 @@
+SCR_ChimeraCharacter : "{6B2B1DE067AE0CDD}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Killer.et" {
+ ID "520EC961A090BE1E"
+ components {
+  ActionsManagerComponent "{520EA1D2F659CE02}" {
+   additionalActions {
+    TCM_IdentifyKillerAction "{6B32E048CF0BAF57}" {
+     ParentContextList {
+      "Chest"
+     }
+     UIInfo SCR_ActionUIInfo "{6B3253ABA2E5DF07}" {
+      Name "Опознать киллера"
+     }
+     VisibilityRange 2
+     Duration 4
+    }
+   }
+  }
+  TCM_KillerComponent "{6B32D8568FA4A39E}" {
+  }
+ }
+}

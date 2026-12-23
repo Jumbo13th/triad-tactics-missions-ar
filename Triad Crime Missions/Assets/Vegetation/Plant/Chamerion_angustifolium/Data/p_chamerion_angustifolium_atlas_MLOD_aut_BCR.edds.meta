@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{59A87FD9EC43EC0C}Assets/Vegetation/Plant/Chamerion_angustifolium/Data/p_chamerion_angustifolium_atlas_MLOD_aut_BCR.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

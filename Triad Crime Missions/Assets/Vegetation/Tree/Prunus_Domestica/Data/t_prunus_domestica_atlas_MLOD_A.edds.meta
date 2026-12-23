@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{5FFF59583CF5857E}Assets/Vegetation/Tree/Prunus_Domestica/Data/t_prunus_domestica_atlas_MLOD_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

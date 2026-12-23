@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{B47B8E8FFC7ABB29}Assets/Structures/Infrastructure/Roads/Data/Path_Concrete_USSR_01_End_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}

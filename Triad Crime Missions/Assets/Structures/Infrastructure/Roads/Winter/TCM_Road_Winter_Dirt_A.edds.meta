@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{6B34A1C4B5D21E63}Assets/Structures/Infrastructure/Roads/Winter/TCM_Road_Winter_Dirt_A.edds"
+ Configurations {
+  PNGResourceClass PC {
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass XBOX_SERIES : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass PS5 : PC {
+  }
+  PNGResourceClass HEADLESS : PC {
+  }
+  PNGResourceClass Xbox : PC {
+  }
+ }
+}
