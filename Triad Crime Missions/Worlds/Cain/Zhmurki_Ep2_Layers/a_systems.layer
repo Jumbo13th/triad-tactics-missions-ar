@@ -47,9 +47,6 @@ Vehicle BLOCK2_CAR3 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/T
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_PPS4"
   }
-  SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
-   m_bIsLocked 1
-  }
  }
  coords 4756.422 55.031 3632.73
  angles 0 129.357 0
@@ -58,9 +55,6 @@ Vehicle BLOCK2_CAR4 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TC
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_PPS4"
-  }
-  SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
-   m_bIsLocked 1
   }
  }
  coords 4750.981 55.022 3637.367

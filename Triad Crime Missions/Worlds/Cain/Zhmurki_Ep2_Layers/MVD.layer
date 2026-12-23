@@ -9,8 +9,8 @@ Vehicle MVD_SOBR_CAR1 : "{1075736A18507260}Prefabs/Vehicles/Wheeled/UAZ452/TCF_U
 }
 Vehicle BLOCK3_CAR1 : "{14E3FACD6F1DF9E4}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_khaki.et" {
  components {
-  SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
-   m_bIsLocked 1
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_PPS3"
   }
  }
  coords 5499 149.265 3983.9
@@ -55,8 +55,8 @@ $grp Vehicle : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ4
  }
  BLOCK1_CAR1 {
   components {
-   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
-    m_bIsLocked 1
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_PPS1"
    }
   }
   coords 5454.184 97.164 3689.998
@@ -64,8 +64,8 @@ $grp Vehicle : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ4
  }
  BLOCK2_CAR1 {
   components {
-   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
-    m_bIsLocked 1
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_PPS2"
    }
   }
   coords 5281.7 23.205 3100.9
@@ -269,8 +269,8 @@ $grp Vehicle : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ21
  }
  BLOCK1_CAR2 {
   components {
-   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
-    m_bIsLocked 1
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_PPS1"
    }
   }
   coords 5451.4 96.227 3682.9
@@ -278,8 +278,8 @@ $grp Vehicle : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ21
  }
  BLOCK2_CAR2 {
   components {
-   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
-    m_bIsLocked 1
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_PPS2"
    }
   }
   coords 5283.557 23.292 3106.197
@@ -287,8 +287,8 @@ $grp Vehicle : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ21
  }
  BLOCK3_CAR2 {
   components {
-   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
-    m_bIsLocked 1
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_PPS3"
    }
   }
   coords 5502.1 150.639 3991.2
