@@ -27,7 +27,7 @@ SCR_AIGroup MVD_PPS1 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PP
  coords 5447 97.875 3694
  angles 0 90 0
  m_aUnitPrefabSlots {
-  "{6B295E5708962223}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Leader.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
+  "{6B295E5708962223}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Leader.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
  }
 }
 SCR_AIGroup MVD_PPS2 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PPS.et" {
@@ -41,7 +41,7 @@ SCR_AIGroup MVD_PPS2 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PP
  coords 5270.2 24.334 3119
  angles 0 90 0
  m_aUnitPrefabSlots {
-  "{6B295E5708962223}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Leader.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
+  "{6B295E5708962223}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Leader.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
  }
 }
 SCR_AIGroup MVD_PPS3 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PPS.et" {
@@ -55,7 +55,7 @@ SCR_AIGroup MVD_PPS3 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PP
  coords 5491.6 148.131 3978.5
  angles 0 115 0
  m_aUnitPrefabSlots {
-  "{6B295E5708962223}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Leader.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
+  "{6B295E5708962223}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Leader.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
  }
 }
 SCR_AIGroup MVD_PPS4 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PPS.et" {
@@ -69,7 +69,7 @@ SCR_AIGroup MVD_PPS4 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PP
  coords 4798 63.344 3655
  angles 0 90 0
  m_aUnitPrefabSlots {
-  "{6B295E5708962223}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Leader.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
+  "{6B295E5708962223}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Leader.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
  }
 }
 SCR_AIGroup MVD_RUBOP2 : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
@@ -83,40 +83,23 @@ SCR_AIGroup MVD_RUBOP2 : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_
  coords 8278.2 30.097 6329.6
  angles 0 112.6 0
 }
-Vehicle MVD_RUBOP2_CAR1 : "{63880E311299A016}Prefabs/Vehicles/Wheeled/S105/S105_white.et" {
+Vehicle MVD_RUBOP2_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_RUBOP2"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 8280.2 30.171 6322.77
- angles 0.716 -161.5 0
+ angles 0.752 -161.5 0
 }
-Vehicle MVD_RUBOP2_CAR2 : "{E6C08F22CB673453}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Onyx.et" {
+Vehicle MVD_RUBOP2_CAR2 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_RUBOP2"
   }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
-  }
  }
  coords 8282.87 30.121 6329.2
- angles 0.123 -156.3 0.18
+ angles 0.119 -156.3 0.18
 }
 SCR_AIGroup MVD_PPS7 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PPS.et" {
  components {
@@ -129,22 +112,14 @@ SCR_AIGroup MVD_PPS7 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PP
  coords 8286.1 29.975 6347.51
  angles 0 113.7 0
 }
-Vehicle MVD_PPS7_CAR1 : "{54C3CC22DEBD57BE}Prefabs/Vehicles/Wheeled/S105/S105_beige.et" {
+Vehicle MVD_PPS7_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_PPS7"
   }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
-  }
  }
- coords 8289.55 30.015 6344.39
- angles 0.674 -156.3 -0.042
+ coords 8289.55 30.016 6344.39
+ angles 0.686 -156.3 -0.034
 }
 SCR_AIGroup MVD_RUBOP1 : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
  components {
@@ -157,40 +132,23 @@ SCR_AIGroup MVD_RUBOP1 : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_
  coords 8293.79 29.905 6364.96
  angles 0 113.7 0
 }
-Vehicle MVD_RUBOP1_CAR1 : "{A1CD41DFE0C93CAD}Prefabs/Vehicles/Wheeled/S105/S105_darkbrown.et" {
+Vehicle MVD_RUBOP1_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_RUBOP1"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
- coords 8295.62 29.919 6358.21
- angles 0.619 -156.3 -0.173
+ coords 8295.62 29.918 6358.21
+ angles 0.633 -156.3 -0.196
 }
-Vehicle MVD_RUBOP1_CAR2 : "{2118FED2857B5B22}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Ash.et" {
+Vehicle MVD_RUBOP1_CAR2 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_RUBOP1"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 8298.36 29.893 6364.44
- angles 0.567 -156.3 0.18
+ angles 0.57 -156.3 0.18
 }
 SCR_AIGroup MVD_PPS6 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PPS.et" {
  components {
@@ -203,23 +161,14 @@ SCR_AIGroup MVD_PPS6 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PP
  coords 8308.7 29.719 6399.1
  angles 0 111.7 0
 }
-Vehicle MVD_PPS6_CAR1 : "{FA1939066D85A1C5}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Pearl.et" {
+Vehicle MVD_PPS6_CAR1 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_PPS6"
   }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
-  }
  }
- coords 8312.26 29.756 6396.07
- angles 0.311 -157.8 0.03
+ coords 8312.26 29.755 6396.07
+ angles 0.308 -157.8 0.027
 }
 SCR_AIGroup MVD_SOBR : "{6B295E575C9B0036}Prefabs/Groups/BLUFOR/TCF_Group_MVD_SOBR.et" {
  components {
@@ -232,18 +181,10 @@ SCR_AIGroup MVD_SOBR : "{6B295E575C9B0036}Prefabs/Groups/BLUFOR/TCF_Group_MVD_SO
  coords 8400.4 29.875 6659.4
  angles 0 -80.2 0
 }
-Vehicle MVD_SOBR_CAR1 : "{780FA841BFE4077F}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_CIV_grey.et" {
+Vehicle MVD_SOBR_CAR1 : "{1075736A18507260}Prefabs/Vehicles/Wheeled/UAZ452/TCF_UAZ3909_Militia.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_SOBR"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 8396.62 29.905 6663.58
@@ -263,178 +204,93 @@ SCR_AIGroup MVD_PPS5 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PP
   "{6B295E5708962223}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Leader.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E57FA53DB2B}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer.et" "{6B295E571838BE0A}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Officer_2.et" "{6B295E571138B01C}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_PPS_Driver.et"
  }
 }
-Vehicle MVD_PPS5_CAR1 : "{8000A0F649FB4B0D}Prefabs/Vehicles/Wheeled/S105/S105_darkred.et" {
+Vehicle MVD_PPS5_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_PPS5"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 8394.28 29.872 6685.42
- angles 0.088 167.5 0.156
+ angles 0.08 167.5 0.132
 }
-Vehicle MVD_PPS5_CAR2 : "{C629A9B629B82DC6}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Niagara.et" {
+Vehicle MVD_PPS5_CAR2 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "MVD_PPS5"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 8392.81 29.843 6692.06
  angles 0 167.5 0
 }
-Vehicle BLOCK1_CAR1 : "{63880E311299A016}Prefabs/Vehicles/Wheeled/S105/S105_white.et" {
+Vehicle BLOCK1_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
  components {
   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
    m_bIsLocked 1
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 5454 97.242 3690.5
- angles 1.967 97 6.635
+ angles 1.965 97 6.623
 }
-Vehicle BLOCK1_CAR2 : "{2118FED2857B5B22}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Ash.et" {
+Vehicle BLOCK1_CAR2 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
  components {
   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
    m_bIsLocked 1
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 5451.4 96.252 3682.9
- angles -1.25 122 7.072
+ angles -1.245 122 7.056
 }
-Vehicle BLOCK2_CAR1 : "{54C3CC22DEBD57BE}Prefabs/Vehicles/Wheeled/S105/S105_beige.et" {
+Vehicle BLOCK2_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
  components {
   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
    m_bIsLocked 1
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 5281.7 23.235 3100.9
  angles 0.512 169 2.635
 }
-Vehicle BLOCK2_CAR2 : "{E6C08F22CB673453}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Onyx.et" {
+Vehicle BLOCK2_CAR2 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
  components {
   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
    m_bIsLocked 1
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 5283.5 23.319 3106.7
  angles -0.42 -171 2.651
 }
-Vehicle BLOCK3_CAR1 : "{A1CD41DFE0C93CAD}Prefabs/Vehicles/Wheeled/S105/S105_darkbrown.et" {
+Vehicle BLOCK3_CAR1 : "{14E3FACD6F1DF9E4}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_khaki.et" {
  components {
   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
    m_bIsLocked 1
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 5499 149.265 3983.9
- angles 2.444 98 9.447
+ angles 2.418 98 9.427
 }
-Vehicle BLOCK3_CAR2 : "{FA1939066D85A1C5}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Pearl.et" {
+Vehicle BLOCK3_CAR2 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
  components {
   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
    m_bIsLocked 1
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
   }
  }
  coords 5502.1 150.639 3991.2
- angles -1.461 123 9.611
+ angles -1.46 123 9.611
 }
-Vehicle VILLAGE_CAR1 : "{63880E311299A016}Prefabs/Vehicles/Wheeled/S105/S105_white.et" {
+Vehicle VILLAGE_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
  components {
   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
    m_bIsLocked 1
   }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
-  }
  }
- coords 4761.4 55.105 3635.1
- angles 3.103 0 -1.87
+ coords 4761.4 55.103 3635.1
+ angles 3.074 0 -1.777
 }
-Vehicle VILLAGE_CAR2 : "{74EECB1BD1CFA116}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Willow.et" {
+Vehicle VILLAGE_CAR2 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
  components {
   SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
    m_bIsLocked 1
   }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "MVD"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "MVD"
-  }
  }
- coords 4763.3 52.285 3593.4
- angles 3.918 120 3.429
+ coords 4763.3 52.286 3593.4
+ angles 3.885 120 3.387
 }

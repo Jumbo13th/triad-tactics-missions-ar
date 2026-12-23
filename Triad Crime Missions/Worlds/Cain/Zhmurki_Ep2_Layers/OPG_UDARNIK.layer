@@ -72,9 +72,6 @@ SCR_AIGroup UDR_BR5 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brig
  }
  coords 6381.9 18.373 3566.3
  angles 0 -80 0
- m_aUnitPrefabSlots {
-  "{6B2B1DE088B5CD98}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Brigadir.et" "{6B2B1DE0246BE649}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Torpeda.et" "{6B2B1DE049D28E15}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Torpeda_2.et" "{6B2B1DE016B62852}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Byk.et" "{6B2B1DE0D2558FCB}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Kachok.et" "{6B2B1DE0E7C4615F}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Vodila.et" "{6B2B1DE02357BCAE}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Lepila.et"
- }
 }
 SCR_AIGroup UDR_BR6 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
  components {
@@ -86,9 +83,6 @@ SCR_AIGroup UDR_BR6 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brig
  }
  coords 6290 13.438 3368
  angles 0 -110 0
- m_aUnitPrefabSlots {
-  "{6B2B1DE088B5CD98}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Brigadir.et" "{6B2B1DE0246BE649}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Torpeda.et" "{6B2B1DE049D28E15}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Torpeda_2.et" "{6B2B1DE016B62852}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Byk.et" "{6B2B1DE0D2558FCB}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Kachok.et" "{6B2B1DE0E7C4615F}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Vodila.et" "{6B2B1DE02357BCAE}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Lepila.et"
- }
 }
 SCR_AIGroup UDR_BR7 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
  components {
@@ -100,9 +94,6 @@ SCR_AIGroup UDR_BR7 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brig
  }
  coords 6257 13.938 3345
  angles 0 -110 0
- m_aUnitPrefabSlots {
-  "{6B2B1DE088B5CD98}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Brigadir.et" "{6B2B1DE0246BE649}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Torpeda.et" "{6B2B1DE049D28E15}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Torpeda_2.et" "{6B2B1DE016B62852}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Byk.et" "{6B2B1DE0D2558FCB}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Kachok.et" "{6B2B1DE0E7C4615F}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Vodila.et" "{6B2B1DE02357BCAE}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Lepila.et"
- }
 }
 SCR_AIGroup UDR_BR8 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
  components {
@@ -114,7 +105,4 @@ SCR_AIGroup UDR_BR8 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brig
  }
  coords 6309 13.141 3419.5
  angles 0 -110 0
- m_aUnitPrefabSlots {
-  "{6B2B1DE088B5CD98}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Brigadir.et" "{6B2B1DE0246BE649}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Torpeda.et" "{6B2B1DE049D28E15}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Torpeda_2.et" "{6B2B1DE016B62852}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Byk.et" "{6B2B1DE0D2558FCB}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Kachok.et" "{6B2B1DE0E7C4615F}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Vodila.et" "{6B2B1DE02357BCAE}Prefabs/Characters/Factions/OPFOR/OPG_Udarnik/TCF_Character_UDR_Lepila.et"
- }
 }
