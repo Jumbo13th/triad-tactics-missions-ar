@@ -29,7 +29,7 @@ class TCM_KillersHouseComponent : LL_ZoneRestrictionComponent
 	[Attribute("", UIWidgets.EditBox, "Faction key of the side that may identify the killers.", category: "Triad Crime Missions")]
 	protected FactionKey m_sIdentifyingFaction;
 
-	[Attribute("", UIWidgets.EditBox, "Notice after every killer but the last. %1 = identified, %2 = all.", category: "Triad Crime Missions")]
+	[Attribute("", UIWidgets.EditBox, "Notice after every killer but the last. %1 = identified, %2 = all. Empty = no notice.", category: "Triad Crime Missions")]
 	protected string m_sIdentifiedMessage;
 
 	[Attribute("", UIWidgets.EditBox, "Notice after the last killer.", category: "Triad Crime Missions")]
@@ -148,7 +148,7 @@ class TCM_KillersHouseComponent : LL_ZoneRestrictionComponent
 			message = string.Format(m_sIdentifiedMessage, m_aIdentified.Count(), m_iTargets);
 
 		LL_LobbyManager lobby = LL_LobbyManager.GetInstance();
-		if (lobby)
+		if (lobby && !message.IsEmpty())
 			lobby.BroadcastAdminMessage_S(message);
 
 		return true;

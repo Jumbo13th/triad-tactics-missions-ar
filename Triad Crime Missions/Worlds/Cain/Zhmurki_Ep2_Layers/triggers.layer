@@ -10,6 +10,9 @@ GenericEntity UdarnikContest : "{2B3F9CB67479CFE7}Prefabs/Triggers/LL_Trigger_Zo
     "UdarnikFlag1"
     "UdarnikFlag2"
     "UdarnikFlag3"
+    "UdarnikFlag4"
+    "UdarnikFlag5"
+    "UdarnikFlag6"
    }
    m_fStatPoints 20
    m_fStatMaxPerPlayer 1
@@ -78,5 +81,14 @@ $grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPo
  }
  UdarnikFlag3 {
   coords 4280 40.156 3568
+ }
+ UdarnikFlag4 {
+  coords 4470 39.938 3507
+ }
+ UdarnikFlag5 {
+  coords 4645 40.578 3432
+ }
+ UdarnikFlag6 {
+  coords 4330 41.469 3647
  }
 }
