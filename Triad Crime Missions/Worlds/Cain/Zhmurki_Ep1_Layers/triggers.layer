@@ -21,7 +21,7 @@ GenericEntity LossesOPG_KAMENSKIE : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigg
 GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
  components {
   LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
-   m_sMessage "Время эпизода истекло. Киллеры мертвы и не опознаны. Победа «Ударника»"
+   m_sMessage "Время эпизода истекло. Опознаны не все киллеры. Победа «Ударника»"
    m_iSeconds 3600
   }
  }

@@ -605,8 +605,8 @@ PolylineShapeEntity KillersHouse : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone
    m_sIdentifyingFaction "OPG_KAMENSKIE"
    m_sIdentifiedMessage "Каменские опознали киллера (%1 из %2)"
    m_sAllIdentifiedMessage "Все киллеры опознаны. Победа Каменских"
-   m_sTimeUpGuarded "Время эпизода истекло. Киллеры мертвы и не опознаны. Победа «Ударника»"
-   m_sTimeUpAlive "Время эпизода истекло. Ликвидированы не все киллеры. Победа Каменских"
+   m_sTimeUpGuarded "Время эпизода истекло. Опознаны не все киллеры. Победа «Ударника»"
+   m_sTimeUpAlive "Время эпизода истекло. Опознаны не все киллеры. Победа «Ударника»"
    m_aStartPositions {
     6770.044 21.12 3759 6775.254 21.12 3758.44 6770.793 21.12 3763.607
    }
