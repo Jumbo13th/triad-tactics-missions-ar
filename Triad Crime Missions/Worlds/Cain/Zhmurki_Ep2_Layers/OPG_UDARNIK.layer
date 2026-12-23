@@ -1,33 +1,92 @@
-SCR_EditorRestrictionZoneEntity UDR_Freeze_N : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 6357.1 28.098 3849.5
-}
-SCR_EditorRestrictionZoneEntity UDR_Freeze_M : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 6403.8 18.377 3580.3
-}
-SCR_EditorRestrictionZoneEntity UDR_Freeze_S : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 6285.6 13.869 3380.3
-}
-SCR_AIGroup UDR_BR1 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B327DEA80DD693B}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 0
+$grp SCR_AIGroup : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
+ UDR_BR1 {
+  components {
+   LL_GroupCallsign "{6B327DEA80DD693B}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 0
+   }
   }
+  coords 6368.316 24.63 3817.005
+  angles 0 36.162 0
  }
- coords 6375 25.141 3832
- angles 0 -70 0
-}
-SCR_AIGroup UDR_BR2 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B32C9F1C12E4C61}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 1
+ UDR_BR3 {
+  components {
+   LL_GroupCallsign "{6B322C05B74107BE}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 0
+   }
   }
+  coords 6400.783 18.51 3581.409
+  angles 0 122.684 0
  }
- coords 6331 36.578 3854
- angles 0 -70 0
+ UDR_BR4 {
+  components {
+   LL_GroupCallsign "{6B3274C6F28D0ADD}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 1
+   }
+  }
+  coords 6424.992 16.559 3561.193
+  angles 0 -146.27 0
+ }
+ UDR_BR5 {
+  components {
+   LL_GroupCallsign "{6B32019F92F67BD4}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 2
+   }
+  }
+  coords 6381.9 18.373 3566.3
+  angles 0 -80 0
+ }
+ UDR_BR6 {
+  components {
+   LL_GroupCallsign "{6B3248C2214597B5}" {
+    m_iCompany 0
+    m_iPlatoon 3
+    m_iSquad 0
+   }
+  }
+  coords 6290 13.438 3368
+  angles 0 -110 0
+ }
+ UDR_BR7 {
+  components {
+   LL_GroupCallsign "{6B32CE0482FD50A0}" {
+    m_iCompany 0
+    m_iPlatoon 3
+    m_iSquad 1
+   }
+  }
+  coords 6255.254 13.938 3345.519
+  angles 0 -78.149 0
+ }
+ UDR_BR8 {
+  components {
+   LL_GroupCallsign "{6B323D60FBFAF742}" {
+    m_iCompany 0
+    m_iPlatoon 3
+    m_iSquad 2
+   }
+  }
+  coords 6308.257 13.141 3418.443
+  angles 0 -162.563 0
+ }
+ UDR_BR2 {
+  components {
+   LL_GroupCallsign "{6B32C9F1C12E4C61}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
+  coords 6396.169 24.051 3824.334
+  angles 0 50.015 0
+ }
 }
 SCR_AIGroup UDR_KORON : "{6B2B1DE0DB526217}Prefabs/Groups/OPFOR/TCF_Group_UDR_Koron.et" {
  components {
@@ -40,69 +99,14 @@ SCR_AIGroup UDR_KORON : "{6B2B1DE0DB526217}Prefabs/Groups/OPFOR/TCF_Group_UDR_Ko
  coords 6372 28.594 3866
  angles 0 -70 0
 }
-SCR_AIGroup UDR_BR3 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B322C05B74107BE}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 0
-  }
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ UDR_Freeze_N {
+  coords 6357.1 28.098 3849.5
  }
- coords 6396.2 19.361 3587.5
- angles 0 -80 0
-}
-SCR_AIGroup UDR_BR4 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B3274C6F28D0ADD}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 1
-  }
+ UDR_Freeze_M {
+  coords 6403.8 18.377 3580.3
  }
- coords 6431.9 15.219 3574.3
- angles 0 -80 0
-}
-SCR_AIGroup UDR_BR5 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B32019F92F67BD4}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 2
-  }
+ UDR_Freeze_S {
+  coords 6285.6 13.869 3380.3
  }
- coords 6381.9 18.373 3566.3
- angles 0 -80 0
-}
-SCR_AIGroup UDR_BR6 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B3248C2214597B5}" {
-   m_iCompany 0
-   m_iPlatoon 3
-   m_iSquad 0
-  }
- }
- coords 6290 13.438 3368
- angles 0 -110 0
-}
-SCR_AIGroup UDR_BR7 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B32CE0482FD50A0}" {
-   m_iCompany 0
-   m_iPlatoon 3
-   m_iSquad 1
-  }
- }
- coords 6257 13.938 3345
- angles 0 -110 0
-}
-SCR_AIGroup UDR_BR8 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B323D60FBFAF742}" {
-   m_iCompany 0
-   m_iPlatoon 3
-   m_iSquad 2
-  }
- }
- coords 6309 13.141 3419.5
- angles 0 -110 0
 }

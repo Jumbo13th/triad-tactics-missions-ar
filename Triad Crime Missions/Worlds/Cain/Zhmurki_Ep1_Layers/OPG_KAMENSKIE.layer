@@ -1,59 +1,7 @@
-SCR_AIGroup KMN_KILLERS : "{6B2B1DE034D9A8B3}Prefabs/Groups/INDFOR/TCF_Group_KMN_Killers.et" {
- components {
-  LL_GroupCallsign "{6B3232AD157B81D3}" {
-   m_iCompany 0
-   m_iPlatoon 0
-   m_iSquad 1
-  }
- }
- coords 6770.044 21.12 3759
- angles 0 144.23 0
- m_aUnitPrefabSlots {
-  "{6B32B920457B686B}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCM_Character_KMN_Killer.et" "{6B32E9970E2D7C8C}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCM_Character_KMN_Likvidator.et" "{6B324FE117D69143}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCM_Character_KMN_Chistilshchik.et"
- }
-}
-SCR_EditorRestrictionZoneEntity KMN_Freeze_Kamensk_1 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 11967.726 7.563 10468.996
-}
-SCR_EditorRestrictionZoneEntity KMN_Freeze_Kamensk_2 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 11921.447 8.836 10521.092
-}
-SCR_AIGroup KMN_HQ : "{6B2B1DE0C05BC55D}Prefabs/Groups/INDFOR/TCF_Group_KMN_Okhrana.et" {
- components {
-  LL_GroupCallsign "{6B3236A12E817976}" {
-   m_iCompany 0
-   m_iPlatoon 0
-   m_iSquad 0
-  }
- }
- coords 11952.255 7.611 10545.679
- angles 0 167.742 0
- m_aUnitPrefabSlots {
-  "{6B2B1DE08137FE50}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Avtoritet.et" "{6B2B1DE0A58A6126}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Telokhranitel_2.et" "{6B2B1DE0A3B23929}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Telokhranitel_3.et" "{6B2B1DE0CFDD5811}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Boets.et" "{6B2B1DE0396579AB}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Voditel.et"
- }
-}
-Vehicle KMN_HQ_CAR1 : "{E6C08F22CB673453}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Onyx.et" {
+Vehicle KMN_ZV2_CAR1 : "{1846AF973412368A}Prefabs/Vehicles/Wheeled/V2101/V2101_darkBlue.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_HQ"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "OPG_KAMENSKIE"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
- }
- coords 11947.665 7.876 10540.414
- angles 0.727 -107.529 -0.044
-}
-Vehicle KMN_HQ_CAR2 : "{A1CD41DFE0C93CAD}Prefabs/Vehicles/Wheeled/S105/S105_darkbrown.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_HQ"
+   m_sGroupName "KMN_ZV2"
   }
   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
@@ -64,128 +12,8 @@ Vehicle KMN_HQ_CAR2 : "{A1CD41DFE0C93CAD}Prefabs/Vehicles/Wheeled/S105/S105_dark
    "faction affiliation" "OPG_KAMENSKIE"
   }
  }
- coords 11954.539 7.739 10541.978
- angles 0.944 -99.336 -0.036
-}
-SCR_AIGroup KMN_BR1 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B32138C315124D4}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 0
-  }
- }
- coords 11880.352 11.632 10497.074
- angles 0 149.676 0
-}
-Vehicle KMN_BR1_CAR1 : "{54C3CC22DEBD57BE}Prefabs/Vehicles/Wheeled/S105/S105_beige.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_BR1"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_KAMENSKIE"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
- }
- coords 11877.402 12.16 10489.024
- angles 3.155 -118.282 -0.359
-}
-Vehicle KMN_BR1_CAR2 : "{C629A9B629B82DC6}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Niagara.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_BR1"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "OPG_KAMENSKIE"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
- }
- coords 11882.549 11.721 10492.188
- angles 3.752 -124.957 0.149
-}
-SCR_AIGroup KMN_BR2 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B32B81D478B50B0}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 1
-  }
- }
- coords 11900.754 9.904 10513.304
- angles 0 137.306 0
-}
-Vehicle KMN_BR2_CAR1 : "{FA1939066D85A1C5}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Pearl.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_BR2"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "OPG_KAMENSKIE"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
- }
- coords 11898.525 10.303 10505.829
- angles 2.726 -132.059 -0.116
-}
-Vehicle KMN_BR2_CAR2 : "{8000A0F649FB4B0D}Prefabs/Vehicles/Wheeled/S105/S105_darkred.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_BR2"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_KAMENSKIE"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
- }
- coords 11903.272 9.965 10510.191
- angles 3.095 -132.845 -0.171
-}
-SCR_AIGroup KMN_BR3 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B32717EEB43868A}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 2
-  }
- }
- coords 11921.652 8.437 10531.328
- angles 0 141.742 0
-}
-Vehicle KMN_BR3_CAR1 : "{321016E0F9361A22}Prefabs/Vehicles/Wheeled/S105/S105_lightgreen.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_BR3"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_KAMENSKIE"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
- }
- coords 11918.805 8.892 10523.972
- angles 2.861 -128.869 -0.359
+ coords 11965.865 6.814 10420.095
+ angles 0.886 8.273 0.129
 }
 Vehicle KMN_BR3_CAR2 : "{2118FED2857B5B22}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Ash.et" {
  components {
@@ -202,28 +30,91 @@ Vehicle KMN_BR3_CAR2 : "{2118FED2857B5B22}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_
    "faction affiliation" "OPG_KAMENSKIE"
   }
  }
- coords 11924.048 8.558 10528.055
+ coords 11924.048 8.528 10528.055
  angles 2.504 -126.727 0.364
 }
-SCR_AIGroup KMN_BR4 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B32BBAA8C19E702}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 0
+$grp Vehicle : "{321016E0F9361A22}Prefabs/Vehicles/Wheeled/S105/S105_lightgreen.et" {
+ KMN_BR3_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "KMN_BR3"
+   }
+   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+     m_sFaction "OPG_KAMENSKIE"
+    }
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "OPG_KAMENSKIE"
+   }
   }
+  coords 11918.805 8.87 10523.972
+  angles 3.211 -128.871 -0.291
  }
- coords 11977.008 7.701 10505.93
- angles 0 -85.941 0
+ KMN_BR6_CAR2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "KMN_BR6"
+   }
+   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+     m_sFaction "OPG_KAMENSKIE"
+    }
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "OPG_KAMENSKIE"
+   }
+  }
+  coords 9585.972 12.264 8595.195
+  angles 1.921 -132.798 -0.559
+ }
 }
-Vehicle KMN_BR4_CAR1 : "{8B65BE75C84F3696}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_cherry.et" {
+$grp Vehicle : "{54C3CC22DEBD57BE}Prefabs/Vehicles/Wheeled/S105/S105_beige.et" {
+ KMN_BR1_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "KMN_BR1"
+   }
+   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+     m_sFaction "OPG_KAMENSKIE"
+    }
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "OPG_KAMENSKIE"
+   }
+  }
+  coords 11877.402 12.137 10489.024
+  angles 2.787 -118.279 -0.483
+ }
+ KMN_ZV1_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "KMN_ZV1"
+   }
+   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+     m_sFaction "OPG_KAMENSKIE"
+    }
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "OPG_KAMENSKIE"
+   }
+  }
+  coords 11969.668 7.5 10460.1
+  angles 0 3.741 0
+ }
+}
+SCR_EditorRestrictionZoneEntity KMN_Freeze_Beach : "{6144B0BE2EAC6897}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneMedium.et" {
+ coords 9592.091 11.992 8604.408
+}
+Vehicle KMN_ZV2_CAR2 : "{6303FEB76E4B719A}Prefabs/Vehicles/Wheeled/T601/T601_beige.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_BR4"
+   m_sGroupName "KMN_ZV2"
   }
   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
     m_sFaction "OPG_KAMENSKIE"
    }
   }
@@ -231,8 +122,8 @@ Vehicle KMN_BR4_CAR1 : "{8B65BE75C84F3696}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_
    "faction affiliation" "OPG_KAMENSKIE"
   }
  }
- coords 11973 7.827 10512.977
- angles -0.716 4.147 0
+ coords 11964.918 6.651 10413.658
+ angles 0.886 8.403 0.131
 }
 Vehicle KMN_BR4_CAR2 : "{63880E311299A016}Prefabs/Vehicles/Wheeled/S105/S105_white.et" {
  components {
@@ -248,81 +139,8 @@ Vehicle KMN_BR4_CAR2 : "{63880E311299A016}Prefabs/Vehicles/Wheeled/S105/S105_whi
    "faction affiliation" "OPG_KAMENSKIE"
   }
  }
- coords 11972.541 7.874 10506.501
+ coords 11972.541 7.844 10506.501
  angles 0 3.974 0
-}
-SCR_AIGroup KMN_BR5 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B328F12F50F1858}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 1
-  }
- }
- coords 11974.88 7.531 10479.588
- angles 0 -86.579 0
-}
-Vehicle KMN_BR5_CAR1 : "{F69FB3BEBCF96315}Prefabs/Vehicles/Wheeled/T601/T601_grey.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_BR5"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_KAMENSKIE"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
- }
- coords 11971.29 7.732 10486.564
- angles 0.649 3.424 0.027
-}
-Vehicle KMN_BR5_CAR2 : "{AE99BC6F557A648F}Prefabs/Vehicles/Wheeled/V2101/V2101_white.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_BR5"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_KAMENSKIE"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
- }
- coords 11970.902 7.677 10480.076
- angles 0.42 3.429 0.027
-}
-SCR_AIGroup KMN_ZV1 : "{6B2B1DE0116D5E04}Prefabs/Groups/INDFOR/TCF_Group_KMN_Zveno.et" {
- components {
-  LL_GroupCallsign "{6B3223CD44909BCB}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 2
-  }
- }
- coords 11973.312 7.406 10454.593
- angles 0 -86.189 0
-}
-Vehicle KMN_ZV1_CAR1 : "{54C3CC22DEBD57BE}Prefabs/Vehicles/Wheeled/S105/S105_beige.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_ZV1"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_KAMENSKIE"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
- }
- coords 11969.668 7.521 10460.1
- angles 0.411 3.741 0.029
 }
 Vehicle KMN_ZV1_CAR2 : "{6A4B416574D1593E}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_valut.et" {
  components {
@@ -339,67 +157,145 @@ Vehicle KMN_ZV1_CAR2 : "{6A4B416574D1593E}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_
    "faction affiliation" "OPG_KAMENSKIE"
   }
  }
- coords 11969.232 7.474 10453.604
- angles 0.305 3.983 0.031
+ coords 11969.232 7.437 10453.604
+ angles 0 3.983 0
 }
-SCR_AIGroup KMN_ZV2 : "{6B2B1DE0116D5E04}Prefabs/Groups/INDFOR/TCF_Group_KMN_Zveno.et" {
- components {
-  LL_GroupCallsign "{6B32AFDE7129EB65}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 3
-  }
- }
- coords 11970.047 6.313 10414.163
- angles 0 -81.588 0
-}
-Vehicle KMN_ZV2_CAR1 : "{1846AF973412368A}Prefabs/Vehicles/Wheeled/V2101/V2101_darkBlue.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_ZV2"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_KAMENSKIE"
+$grp SCR_AIGroup : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
+ KMN_BR1 {
+  components {
+   LL_GroupCallsign "{6B32138C315124D4}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 0
    }
   }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
+  coords 11880.352 11.632 10497.074
+  angles 0 149.676 0
  }
- coords 11965.865 6.837 10420.095
- angles 1.227 8.274 0.072
-}
-Vehicle KMN_ZV2_CAR2 : "{6303FEB76E4B719A}Prefabs/Vehicles/Wheeled/T601/T601_beige.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_ZV2"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_KAMENSKIE"
+ KMN_BR2 {
+  components {
+   LL_GroupCallsign "{6B32B81D478B50B0}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 1
    }
   }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
+  coords 11900.754 9.904 10513.304
+  angles 0 137.306 0
+ }
+ KMN_BR3 {
+  components {
+   LL_GroupCallsign "{6B32717EEB43868A}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 2
+   }
+  }
+  coords 11921.652 8.437 10531.328
+  angles 0 141.742 0
+ }
+ KMN_BR4 {
+  components {
+   LL_GroupCallsign "{6B32BBAA8C19E702}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 0
+   }
+  }
+  coords 11977.008 7.701 10505.93
+  angles 0 -85.941 0
+ }
+ KMN_BR5 {
+  components {
+   LL_GroupCallsign "{6B328F12F50F1858}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 1
+   }
+  }
+  coords 11974.88 7.531 10479.588
+  angles 0 -86.579 0
+ }
+ KMN_BR6 {
+  components {
+   LL_GroupCallsign "{6B32E322DED8ED54}" {
+    m_iCompany 0
+    m_iPlatoon 3
+    m_iSquad 0
+   }
+  }
+  coords 9583.671 12.155 8587.664
+  angles 0 -42.312 0
+ }
+}
+$grp SCR_AIGroup : "{6B2B1DE0116D5E04}Prefabs/Groups/INDFOR/TCF_Group_KMN_Zveno.et" {
+ KMN_ZV1 {
+  components {
+   LL_GroupCallsign "{6B3223CD44909BCB}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 2
+   }
+  }
+  coords 11973.312 7.406 10454.593
+  angles 0 -86.189 0
+ }
+ KMN_ZV2 {
+  components {
+   LL_GroupCallsign "{6B32AFDE7129EB65}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 3
+   }
+  }
+  coords 11970.047 6.313 10414.163
+  angles 0 -81.588 0
+ }
+ KMN_ZV3 {
+  components {
+   LL_GroupCallsign "{6B32D8B18AA1F854}" {
+    m_iCompany 0
+    m_iPlatoon 3
+    m_iSquad 1
+   }
+  }
+  coords 9605.298 11.922 8608.173
+  angles 0 -45.017 0
+ }
+}
+SCR_AIGroup KMN_KILLERS : "{6B2B1DE034D9A8B3}Prefabs/Groups/INDFOR/TCF_Group_KMN_Killers.et" {
+ components {
+  LL_GroupCallsign "{6B3232AD157B81D3}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 1
   }
  }
- coords 11964.918 6.688 10413.658
- angles 1.206 8.404 0.196
+ coords 6770.044 21.12 3759
+ angles 0 144.23 0
+ m_aUnitPrefabSlots {
+  "{6B32B920457B686B}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCM_Character_KMN_Killer.et"
+  "{6B32E9970E2D7C8C}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCM_Character_KMN_Likvidator.et"
+  "{6B324FE117D69143}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCM_Character_KMN_Chistilshchik.et"
+ }
 }
-SCR_EditorRestrictionZoneEntity KMN_Freeze_Beach : "{6144B0BE2EAC6897}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneMedium.et" {
- coords 9592.091 11.992 8604.408
-}
-SCR_AIGroup KMN_BR6 : "{6B2B1DE00183A2C4}Prefabs/Groups/INDFOR/TCF_Group_KMN_Brigada.et" {
+SCR_AIGroup KMN_HQ : "{6B2B1DE0C05BC55D}Prefabs/Groups/INDFOR/TCF_Group_KMN_Okhrana.et" {
  components {
-  LL_GroupCallsign "{6B32E322DED8ED54}" {
+  LL_GroupCallsign "{6B3236A12E817976}" {
    m_iCompany 0
-   m_iPlatoon 3
+   m_iPlatoon 0
    m_iSquad 0
   }
  }
- coords 9583.671 12.155 8587.664
- angles 0 -42.312 0
+ coords 11952.255 7.611 10545.679
+ angles 0 167.742 0
+ m_aUnitPrefabSlots {
+  "{6B2B1DE08137FE50}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Avtoritet.et"
+  "{6B2B1DE0A58A6126}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Telokhranitel_2.et"
+  "{6B2B1DE0A3B23929}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Telokhranitel_3.et"
+  "{6B2B1DE0CFDD5811}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Boets.et"
+  "{6B2B1DE0396579AB}Prefabs/Characters/Factions/INDFOR/OPG_Kamenskie/TCF_Character_KMN_Voditel.et"
+ }
 }
 Vehicle KMN_BR6_CAR1 : "{74EECB1BD1CFA116}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Willow.et" {
  components {
@@ -416,53 +312,44 @@ Vehicle KMN_BR6_CAR1 : "{74EECB1BD1CFA116}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_
    "faction affiliation" "OPG_KAMENSKIE"
   }
  }
- coords 9581.15 12.468 8590.788
+ coords 9581.15 12.439 8590.788
  angles 1.264 -132.047 0.065
 }
-Vehicle KMN_BR6_CAR2 : "{321016E0F9361A22}Prefabs/Vehicles/Wheeled/S105/S105_lightgreen.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_BR6"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_KAMENSKIE"
+$grp Vehicle : "{8000A0F649FB4B0D}Prefabs/Vehicles/Wheeled/S105/S105_darkred.et" {
+ KMN_BR2_CAR2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "KMN_BR2"
+   }
+   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+     m_sFaction "OPG_KAMENSKIE"
+    }
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "OPG_KAMENSKIE"
    }
   }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
+  coords 11903.272 9.931 10510.191
+  angles 3.79 -132.843 0.143
  }
- coords 9585.972 12.301 8595.195
- angles 1.633 -132.795 -0.202
-}
-SCR_AIGroup KMN_ZV3 : "{6B2B1DE0116D5E04}Prefabs/Groups/INDFOR/TCF_Group_KMN_Zveno.et" {
- components {
-  LL_GroupCallsign "{6B32D8B18AA1F854}" {
-   m_iCompany 0
-   m_iPlatoon 3
-   m_iSquad 1
-  }
- }
- coords 9605.298 11.922 8608.173
- angles 0 -45.017 0
-}
-Vehicle KMN_ZV3_CAR1 : "{8000A0F649FB4B0D}Prefabs/Vehicles/Wheeled/S105/S105_darkred.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "KMN_ZV3"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_KAMENSKIE"
+ KMN_ZV3_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "KMN_ZV3"
+   }
+   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+     m_sFaction "OPG_KAMENSKIE"
+    }
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "OPG_KAMENSKIE"
    }
   }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_KAMENSKIE"
-  }
+  coords 9601.566 11.817 8610.113
+  angles 1.266 -134.665 0.007
  }
- coords 9601.566 11.858 8610.113
- angles 0.716 -134.665 0
 }
 Vehicle KMN_ZV3_CAR2 : "{84F4CC8B52D29E85}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_eggplant.et" {
  components {
@@ -479,6 +366,137 @@ Vehicle KMN_ZV3_CAR2 : "{84F4CC8B52D29E85}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_
    "faction affiliation" "OPG_KAMENSKIE"
   }
  }
- coords 9606.182 11.782 8614.721
- angles 0.55 -135.17 -0.004
+ coords 9606.182 11.75 8614.721
+ angles 0 -135.17 0
+}
+Vehicle KMN_BR4_CAR1 : "{8B65BE75C84F3696}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_cherry.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "KMN_BR4"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ВАЗ-2109"
+    m_sFaction "OPG_KAMENSKIE"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_KAMENSKIE"
+  }
+ }
+ coords 11973 7.797 10512.977
+ angles -0.893 4.147 -0.065
+}
+Vehicle KMN_HQ_CAR2 : "{A1CD41DFE0C93CAD}Prefabs/Vehicles/Wheeled/S105/S105_darkbrown.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "KMN_HQ"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "OPG_KAMENSKIE"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_KAMENSKIE"
+  }
+ }
+ coords 11954.539 7.71 10541.978
+ angles 0.883 -99.336 -0.145
+}
+Vehicle KMN_BR5_CAR2 : "{AE99BC6F557A648F}Prefabs/Vehicles/Wheeled/V2101/V2101_white.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "KMN_BR5"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "OPG_KAMENSKIE"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_KAMENSKIE"
+  }
+ }
+ coords 11970.902 7.656 10480.076
+ angles 0 3.429 0
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ KMN_Freeze_Kamensk_1 {
+  coords 11967.726 7.563 10468.996
+ }
+ KMN_Freeze_Kamensk_2 {
+  coords 11921.447 8.836 10521.092
+ }
+}
+Vehicle KMN_BR1_CAR2 : "{C629A9B629B82DC6}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Niagara.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "KMN_BR1"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ВАЗ-2109"
+    m_sFaction "OPG_KAMENSKIE"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_KAMENSKIE"
+  }
+ }
+ coords 11882.549 11.687 10492.188
+ angles 3.224 -124.956 -0.071
+}
+Vehicle KMN_HQ_CAR1 : "{E6C08F22CB673453}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Onyx.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "KMN_HQ"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ВАЗ-2109"
+    m_sFaction "OPG_KAMENSKIE"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_KAMENSKIE"
+  }
+ }
+ coords 11947.665 7.844 10540.414
+ angles 0 -107.529 0
+}
+Vehicle KMN_BR5_CAR1 : "{F69FB3BEBCF96315}Prefabs/Vehicles/Wheeled/T601/T601_grey.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "KMN_BR5"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "OPG_KAMENSKIE"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_KAMENSKIE"
+  }
+ }
+ coords 11971.29 7.697 10486.564
+ angles 0.894 3.424 0.054
+}
+Vehicle KMN_BR2_CAR1 : "{FA1939066D85A1C5}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Pearl.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "KMN_BR2"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ВАЗ-2109"
+    m_sFaction "OPG_KAMENSKIE"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_KAMENSKIE"
+  }
+ }
+ coords 11898.525 10.27 10505.829
+ angles 2.527 -132.059 0.13
 }

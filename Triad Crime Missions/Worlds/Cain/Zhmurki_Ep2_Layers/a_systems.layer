@@ -42,3 +42,27 @@ LL_GameModeCoop LL_GameMode_Lobby1 : "{E270881FCEBB1B99}Prefabs/MP/Modes/Editor/
  coords 5213.396 101.13 7984.825
  m_iFreezeTime 300000
 }
+Vehicle BLOCK2_CAR3 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_PPS4"
+  }
+  SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
+   m_bIsLocked 1
+  }
+ }
+ coords 4756.422 55.031 3632.73
+ angles 0 129.357 0
+}
+Vehicle BLOCK2_CAR4 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "MVD_PPS4"
+  }
+  SCR_BaseLockComponent "{54D6FBC0EA806FE5}" {
+   m_bIsLocked 1
+  }
+ }
+ coords 4750.981 55.022 3637.367
+ angles -1.945 130.156 -0.47
+}

@@ -1,71 +1,7 @@
-SCR_EditorRestrictionZoneEntity UDR_Freeze_1 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 4364.046 40.187 3540.167
-}
-SCR_EditorRestrictionZoneEntity UDR_Freeze_2 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 4451.522 40.351 3496.405
-}
-SCR_AIGroup UDR_KORON : "{6B2B1DE0DB526217}Prefabs/Groups/OPFOR/TCF_Group_UDR_Koron.et" {
- components {
-  LL_GroupCallsign "{6B3290BA0DE98077}" {
-   m_iCompany 0
-   m_iPlatoon 0
-   m_iSquad 0
-  }
- }
- coords 4416.361 40.371 3499.5
- angles 0 23.244 0
-}
-Vehicle UDR_KORON_CAR1 : "{E6C08F22CB673453}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Onyx.et" {
+Vehicle UDR_BR5_CAR2 : "{1846AF973412368A}Prefabs/Vehicles/Wheeled/V2101/V2101_darkBlue.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "UDR_KORON"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "OPG_UDARNIK"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_UDARNIK"
-  }
- }
- coords 4419.254 40.499 3503.7
- angles 0 113.244 0
-}
-SCR_AIGroup UDR_BR1 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B320D060FB3283B}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 0
-  }
- }
- coords 4492.589 40.246 3473.558
- angles 0 19.704 0
-}
-Vehicle UDR_BR1_CAR1 : "{8B65BE75C84F3696}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_cherry.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "UDR_BR1"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    Name "ВАЗ-2109"
-    m_sFaction "OPG_UDARNIK"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_UDARNIK"
-  }
- }
- coords 4500.297 40.224 3475.047
- angles -0.315 109.628 -0.15
-}
-Vehicle UDR_BR1_CAR2 : "{54C3CC22DEBD57BE}Prefabs/Vehicles/Wheeled/S105/S105_beige.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "UDR_BR1"
+   m_sGroupName "UDR_BR5"
   }
   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
@@ -76,36 +12,8 @@ Vehicle UDR_BR1_CAR2 : "{54C3CC22DEBD57BE}Prefabs/Vehicles/Wheeled/S105/S105_bei
    "faction affiliation" "OPG_UDARNIK"
   }
  }
- coords 4494.169 40.249 3477.244
- angles 0 109.784 0
-}
-SCR_AIGroup UDR_BR2 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B32698E57A301E7}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 1
-  }
- }
- coords 4466.72 40.32 3483.051
- angles 0 20.108 0
-}
-Vehicle UDR_BR2_CAR1 : "{321016E0F9361A22}Prefabs/Vehicles/Wheeled/S105/S105_lightgreen.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "UDR_BR2"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_UDARNIK"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_UDARNIK"
-  }
- }
- coords 4474.421 40.311 3484.486
- angles 0 110.276 0
+ coords 4362.77 40.156 3534.72
+ angles 0 146.961 0
 }
 Vehicle UDR_BR2_CAR2 : "{2118FED2857B5B22}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Ash.et" {
  components {
@@ -122,19 +30,185 @@ Vehicle UDR_BR2_CAR2 : "{2118FED2857B5B22}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_
    "faction affiliation" "OPG_UDARNIK"
   }
  }
- coords 4468.343 40.318 3486.708
- angles -0.298 109.868 -0.152
+ coords 4468.343 40.281 3486.708
+ angles 0 109.868 0
 }
-SCR_AIGroup UDR_BR3 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
+Vehicle UDR_BR2_CAR1 : "{321016E0F9361A22}Prefabs/Vehicles/Wheeled/S105/S105_lightgreen.et" {
  components {
-  LL_GroupCallsign "{6B32CFA44D65E0F1}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 2
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "UDR_BR2"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "OPG_UDARNIK"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_UDARNIK"
   }
  }
- coords 4441.454 40.396 3491.191
- angles 0 16.845 0
+ coords 4474.421 40.281 3484.486
+ angles 0 110.276 0
+}
+$grp Vehicle : "{54C3CC22DEBD57BE}Prefabs/Vehicles/Wheeled/S105/S105_beige.et" {
+ UDR_BR1_CAR2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "UDR_BR1"
+   }
+   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+     m_sFaction "OPG_UDARNIK"
+    }
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "OPG_UDARNIK"
+   }
+  }
+  coords 4494.169 40.219 3477.244
+  angles 0 109.784 0
+ }
+ UDR_BR6_CAR2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "UDR_BR6"
+   }
+   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+     m_sFaction "OPG_UDARNIK"
+    }
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "OPG_UDARNIK"
+   }
+  }
+  coords 4353.147 40.285 3560.205
+  angles -0.874 167.51 0.194
+ }
+}
+Vehicle UDR_BR5_CAR1 : "{6303FEB76E4B719A}Prefabs/Vehicles/Wheeled/T601/T601_beige.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "UDR_BR5"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "OPG_UDARNIK"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_UDARNIK"
+  }
+ }
+ coords 4367.364 40.156 3529.053
+ angles 0 135.108 0
+}
+Vehicle UDR_BR3_CAR2 : "{63880E311299A016}Prefabs/Vehicles/Wheeled/S105/S105_white.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "UDR_BR3"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "OPG_UDARNIK"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_UDARNIK"
+  }
+ }
+ coords 4442.842 40.375 3494.957
+ angles 0 107.035 0
+}
+SCR_AIGroup UDR_ZV1 : "{6B2B1DE0238A32D0}Prefabs/Groups/OPFOR/TCF_Group_UDR_Zveno.et" {
+ components {
+  LL_GroupCallsign "{6B324983363BE70D}" {
+   m_iCompany 0
+   m_iPlatoon 3
+   m_iSquad 0
+  }
+ }
+ coords 4344.099 40.579 3589.058
+ angles 0 80.507 0
+}
+$grp SCR_AIGroup : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
+ UDR_BR1 {
+  components {
+   LL_GroupCallsign "{6B320D060FB3283B}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
+  coords 4492.589 40.246 3473.558
+  angles 0 19.704 0
+ }
+ UDR_BR2 {
+  components {
+   LL_GroupCallsign "{6B32698E57A301E7}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
+  coords 4466.72 40.32 3483.051
+  angles 0 20.108 0
+ }
+ UDR_BR3 {
+  components {
+   LL_GroupCallsign "{6B32CFA44D65E0F1}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 2
+   }
+  }
+  coords 4441.454 40.396 3491.191
+  angles 0 16.845 0
+ }
+ UDR_BR4 {
+  components {
+   LL_GroupCallsign "{6B32AF769B8D42B5}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 0
+   }
+  }
+  coords 4388.373 40.267 3510.979
+  angles 0 21.699 0
+ }
+ UDR_BR5 {
+  components {
+   LL_GroupCallsign "{6B323E6403968D13}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 1
+   }
+  }
+  coords 4360.01 40.156 3532.328
+  angles 0 51.213 0
+ }
+ UDR_BR6 {
+  components {
+   LL_GroupCallsign "{6B32318AE4A26219}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 2
+   }
+  }
+  coords 4349.675 40.296 3559.584
+  angles 0 76.692 0
+ }
+}
+SCR_AIGroup UDR_KORON : "{6B2B1DE0DB526217}Prefabs/Groups/OPFOR/TCF_Group_UDR_Koron.et" {
+ components {
+  LL_GroupCallsign "{6B3290BA0DE98077}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 0
+  }
+ }
+ coords 4412.427 40.371 3504.864
+ angles 0 18.565 0
 }
 Vehicle UDR_BR3_CAR1 : "{74EECB1BD1CFA116}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Willow.et" {
  components {
@@ -151,36 +225,8 @@ Vehicle UDR_BR3_CAR1 : "{74EECB1BD1CFA116}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_
    "faction affiliation" "OPG_UDARNIK"
   }
  }
- coords 4449.082 40.395 3493.066
- angles -0.463 106.731 0.429
-}
-Vehicle UDR_BR3_CAR2 : "{63880E311299A016}Prefabs/Vehicles/Wheeled/S105/S105_white.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "UDR_BR3"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_UDARNIK"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_UDARNIK"
-  }
- }
- coords 4442.842 40.408 3494.957
- angles -0.127 107.035 -0.131
-}
-SCR_AIGroup UDR_BR4 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B32AF769B8D42B5}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 0
-  }
- }
- coords 4388.373 40.267 3510.979
- angles 0 21.699 0
+ coords 4449.082 40.36 3493.066
+ angles -0.258 106.734 0.857
 }
 Vehicle UDR_BR4_CAR1 : "{8000A0F649FB4B0D}Prefabs/Vehicles/Wheeled/S105/S105_darkred.et" {
  components {
@@ -196,8 +242,8 @@ Vehicle UDR_BR4_CAR1 : "{8000A0F649FB4B0D}Prefabs/Vehicles/Wheeled/S105/S105_dar
    "faction affiliation" "OPG_UDARNIK"
   }
  }
- coords 4396.17 40.374 3512.199
- angles 0.295 111.051 -0.527
+ coords 4396.17 40.344 3512.199
+ angles 0 111.051 0
 }
 Vehicle UDR_BR4_CAR2 : "{84F4CC8B52D29E85}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_eggplant.et" {
  components {
@@ -214,69 +260,13 @@ Vehicle UDR_BR4_CAR2 : "{84F4CC8B52D29E85}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_
    "faction affiliation" "OPG_UDARNIK"
   }
  }
- coords 4390.001 40.328 3514.693
- angles 0.48 113.333 -0.314
+ coords 4390.001 40.302 3514.693
+ angles 0.355 113.335 -0.822
 }
-SCR_AIGroup UDR_BR5 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B323E6403968D13}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 1
-  }
- }
- coords 4360.01 40.156 3532.328
- angles 0 51.213 0
-}
-Vehicle UDR_BR5_CAR1 : "{6303FEB76E4B719A}Prefabs/Vehicles/Wheeled/T601/T601_beige.et" {
+Vehicle UDR_BR1_CAR1 : "{8B65BE75C84F3696}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_cherry.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "UDR_BR5"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_UDARNIK"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_UDARNIK"
-  }
- }
- coords 4367.364 40.186 3529.053
- angles 0 135.108 0
-}
-Vehicle UDR_BR5_CAR2 : "{1846AF973412368A}Prefabs/Vehicles/Wheeled/V2101/V2101_darkBlue.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "UDR_BR5"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_UDARNIK"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_UDARNIK"
-  }
- }
- coords 4362.77 40.186 3534.72
- angles 0 146.961 0
-}
-SCR_AIGroup UDR_BR6 : "{6B2B1DE0CF8C10A3}Prefabs/Groups/OPFOR/TCF_Group_UDR_Brigada.et" {
- components {
-  LL_GroupCallsign "{6B32318AE4A26219}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 2
-  }
- }
- coords 4349.675 40.296 3559.584
- angles 0 76.692 0
-}
-Vehicle UDR_BR6_CAR1 : "{FA1939066D85A1C5}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Pearl.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "UDR_BR6"
+   m_sGroupName "UDR_BR1"
   }
   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
@@ -288,36 +278,8 @@ Vehicle UDR_BR6_CAR1 : "{FA1939066D85A1C5}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_
    "faction affiliation" "OPG_UDARNIK"
   }
  }
- coords 4354.728 40.28 3553.708
- angles 0 164.747 0
-}
-Vehicle UDR_BR6_CAR2 : "{54C3CC22DEBD57BE}Prefabs/Vehicles/Wheeled/S105/S105_beige.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "UDR_BR6"
-  }
-  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
-   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
-    m_sFaction "OPG_UDARNIK"
-   }
-  }
-  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
-   "faction affiliation" "OPG_UDARNIK"
-  }
- }
- coords 4353.147 40.322 3560.205
- angles -0.511 167.511 0.097
-}
-SCR_AIGroup UDR_ZV1 : "{6B2B1DE0238A32D0}Prefabs/Groups/OPFOR/TCF_Group_UDR_Zveno.et" {
- components {
-  LL_GroupCallsign "{6B324983363BE70D}" {
-   m_iCompany 0
-   m_iPlatoon 3
-   m_iSquad 0
-  }
- }
- coords 4344.099 40.579 3589.058
- angles 0 80.507 0
+ coords 4500.297 40.188 3475.047
+ angles 0 109.628 0
 }
 Vehicle UDR_ZV1_CAR1 : "{A1CD41DFE0C93CAD}Prefabs/Vehicles/Wheeled/S105/S105_darkbrown.et" {
  components {
@@ -333,8 +295,16 @@ Vehicle UDR_ZV1_CAR1 : "{A1CD41DFE0C93CAD}Prefabs/Vehicles/Wheeled/S105/S105_dar
    "faction affiliation" "OPG_UDARNIK"
   }
  }
- coords 4348.9 40.551 3584.554
- angles -0.443 170.744 -0.349
+ coords 4348.9 40.517 3584.554
+ angles -0.144 170.739 -0.883
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ UDR_Freeze_1 {
+  coords 4364.046 40.187 3540.167
+ }
+ UDR_Freeze_2 {
+  coords 4451.522 40.351 3496.405
+ }
 }
 Vehicle UDR_ZV1_CAR2 : "{C629A9B629B82DC6}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Niagara.et" {
  components {
@@ -351,6 +321,42 @@ Vehicle UDR_ZV1_CAR2 : "{C629A9B629B82DC6}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_
    "faction affiliation" "OPG_UDARNIK"
   }
  }
- coords 4347.827 40.62 3590.899
- angles -0.26 169.786 -0.011
+ coords 4347.827 40.594 3590.899
+ angles 0 169.786 0
+}
+Vehicle UDR_KORON_CAR1 : "{E6C08F22CB673453}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Onyx.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "UDR_KORON"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ВАЗ-2109"
+    m_sFaction "OPG_UDARNIK"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_UDARNIK"
+  }
+ }
+ coords 4414.666 40.438 3507.209
+ angles 0 107.576 0
+}
+Vehicle UDR_BR6_CAR1 : "{FA1939066D85A1C5}Prefabs/Vehicles/Wheeled/vaz_2109/vaz_2109_Pearl.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "UDR_BR6"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ВАЗ-2109"
+    m_sFaction "OPG_UDARNIK"
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "OPG_UDARNIK"
+  }
+ }
+ coords 4354.728 40.25 3553.708
+ angles 0 164.747 0
 }

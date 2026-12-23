@@ -1,37 +1,120 @@
-SCR_EditorRestrictionZoneEntity MVD_Freeze_West1 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 10434.522 124.656 10336.75
-}
-SCR_EditorRestrictionZoneEntity MVD_Freeze_West2 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 10507.379 126.243 10365.941
-}
-SCR_EditorRestrictionZoneEntity MVD_Freeze_Coast1 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 10751.654 4.02 9775.503
-}
-SCR_EditorRestrictionZoneEntity MVD_Freeze_Coast2 : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 10806.942 2.032 9783.002
-}
-SCR_AIGroup MVD_HQ : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
- components {
-  LL_GroupCallsign "{6B3207E282DED4E6}" {
-   m_iCompany 0
-   m_iPlatoon 0
-   m_iSquad 0
+$grp Vehicle : "{1075736A18507260}Prefabs/Vehicles/Wheeled/UAZ452/TCF_UAZ3909_Militia.et" {
+ MVD_SOBR1_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_SOBR1"
+   }
   }
+  coords 10532.51 126.085 10383.954
+  angles -0.881 79.733 0.16
  }
- coords 10483.499 126.248 10365.193
- angles 0 -18.818 0
- m_aUnitPrefabSlots {
-  "{6B295E57600E0BA4}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_UBOP_Senior.et" "{6B295E5740D6247D}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_UBOP_CID_2.et"
+ MVD_OMON1_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_OMON1"
+   }
+  }
+  coords 10436.892 125.625 10351.631
+  angles 0 62.509 0
+ }
+ MVD_OMON2_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_OMON2"
+   }
+  }
+  coords 10415.914 125.884 10339.512
+  angles -1.254 52.708 -0.17
+ }
+ MVD_OMON3_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_OMON3"
+   }
+  }
+  coords 10747.616 3 9764.698
+  angles 0 97.014 0
  }
 }
-Vehicle MVD_HQ_CAR1 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
+Vehicle MVD_SN_CAR1 : "{14E3FACD6F1DF9E4}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_khaki.et" {
  components {
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_HQ"
+   m_sGroupName "MVD_SN"
   }
  }
- coords 10482.456 126.363 10369.804
- angles 0.486 71.182 0.257
+ coords 10461.762 125.903 10364.123
+ angles 0.807 64.409 -0.387
+}
+$grp Vehicle : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
+ MVD_RUBOP1_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_RUBOP1"
+   }
+  }
+  coords 10515.506 126.219 10380.979
+  angles 0 79.712 0
+ }
+ MVD_PPS1_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_PPS1"
+   }
+  }
+  coords 10398.612 126.594 10325.402
+  angles -2.518 50.71 -0.252
+ }
+ MVD_RUBOP2_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_RUBOP2"
+   }
+  }
+  coords 10809.772 2.035 9774.438
+  angles -0.84 69.803 0.309
+ }
+ MVD_RUBOP3_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_RUBOP3"
+   }
+  }
+  coords 10785.09 2.545 9766.163
+  angles -0.857 73.133 0.26
+ }
+ MVD_PPS2_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_PPS2"
+   }
+  }
+  coords 10726.44 3.094 9766.95
+  angles 0 96.969 0
+ }
+}
+$grp SCR_AIGroup : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PPS.et" {
+ MVD_PPS1 {
+  components {
+   LL_GroupCallsign "{6B32C13B29B13E6F}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
+  coords 10400.864 126.513 10322.018
+  angles 0 -43.242 0
+ }
+ MVD_PPS2 {
+  components {
+   LL_GroupCallsign "{6B32ACA0C04F16AC}" {
+    m_iCompany 0
+    m_iPlatoon 3
+    m_iSquad 0
+   }
+  }
+  coords 10728.609 3.094 9770.204
+  angles 0 -173.031 0
+ }
 }
 SCR_AIGroup MVD_SOBR1 : "{6B295E575C9B0036}Prefabs/Groups/BLUFOR/TCF_Group_MVD_SOBR.et" {
  components {
@@ -41,106 +124,58 @@ SCR_AIGroup MVD_SOBR1 : "{6B295E575C9B0036}Prefabs/Groups/BLUFOR/TCF_Group_MVD_S
    m_iSquad 1
   }
  }
- coords 10534.118 126.092 10378.167
- angles 0 -10.266 0
+ coords 10527.799 126.092 10378.001
+ angles 0 -11.143 0
 }
-Vehicle MVD_SOBR1_CAR1 : "{1075736A18507260}Prefabs/Vehicles/Wheeled/UAZ452/TCF_UAZ3909_Militia.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_SOBR1"
+$grp SCR_AIGroup : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
+ MVD_HQ {
+  components {
+   LL_GroupCallsign "{6B3207E282DED4E6}" {
+    m_iCompany 0
+    m_iPlatoon 0
+    m_iSquad 0
+   }
+  }
+  coords 10483.499 126.248 10365.193
+  angles 0 -18.818 0
+  m_aUnitPrefabSlots {
+   "{6B295E57600E0BA4}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_UBOP_Senior.et"
+   "{6B295E5740D6247D}Prefabs/Characters/Factions/BLUFOR/MVD/TCF_Character_UBOP_CID_2.et"
   }
  }
- coords 10537.099 126.08 10381.349
- angles -0.624 79.734 -0.247
-}
-SCR_AIGroup MVD_OMON1 : "{6B295ECF24290020}Prefabs/Groups/BLUFOR/TCF_Group_MVD_OMON.et" {
- components {
-  LL_GroupCallsign "{6B32340010181EC4}" {
-   m_iCompany 0
-   m_iPlatoon 0
-   m_iSquad 2
+ MVD_RUBOP1 {
+  components {
+   LL_GroupCallsign "{6B32DB55AF17338F}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 0
+   }
   }
+  coords 10511.448 125.884 10374.87
+  angles 0 -9.16 0
  }
- coords 10433.779 125.619 10343.527
- angles 0 -27.491 0
-}
-Vehicle MVD_OMON1_CAR1 : "{1075736A18507260}Prefabs/Vehicles/Wheeled/UAZ452/TCF_UAZ3909_Militia.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_OMON1"
+ MVD_RUBOP2 {
+  components {
+   LL_GroupCallsign "{6B32D10BE77BC787}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 2
+   }
   }
+  coords 10808.022 2.052 9777.887
+  angles 0 159.198 0
  }
- coords 10435.407 125.67 10347.981
- angles -0.768 62.509 -0.017
-}
-SCR_AIGroup MVD_OMON2 : "{6B295ECF24290020}Prefabs/Groups/BLUFOR/TCF_Group_MVD_OMON.et" {
- components {
-  LL_GroupCallsign "{6B32EA3AE47B37FE}" {
-   m_iCompany 0
-   m_iPlatoon 0
-   m_iSquad 3
+ MVD_RUBOP3 {
+  components {
+   LL_GroupCallsign "{6B32970DFCA3A08B}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 3
+   }
   }
+  coords 10783.209 2.559 9769.075
+  angles 0 165.407 0
  }
- coords 10415.893 125.976 10331.67
- angles 0 -36.536 0
-}
-Vehicle MVD_OMON2_CAR1 : "{1075736A18507260}Prefabs/Vehicles/Wheeled/UAZ452/TCF_UAZ3909_Militia.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_OMON2"
-  }
- }
- coords 10416.8 125.949 10336.325
- angles -1.282 53.464 -0.139
-}
-SCR_AIGroup MVD_RUBOP1 : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
- components {
-  LL_GroupCallsign "{6B32DB55AF17338F}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 0
-  }
- }
- coords 10512.32 125.884 10371.249
- angles 0 -10.072 0
-}
-Vehicle MVD_RUBOP1_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_RUBOP1"
-  }
- }
- coords 10516.541 126.248 10377.59
- angles -0.018 79.712 -0.029
-}
-Vehicle MVD_RUBOP1_CAR2 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_RUBOP1"
-  }
- }
- coords 10510.014 126.298 10376.433
- angles -0.609 80.131 -0.209
-}
-SCR_AIGroup MVD_PPS1 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PPS.et" {
- components {
-  LL_GroupCallsign "{6B32C13B29B13E6F}" {
-   m_iCompany 0
-   m_iPlatoon 1
-   m_iSquad 1
-  }
- }
- coords 10403.925 125.98 10317.554
- angles 0 -41.288 0
-}
-Vehicle MVD_PPS1_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_PPS1"
-  }
- }
- coords 10400.896 126.608 10323.277
- angles -2.048 48.712 0.024
 }
 SCR_AIGroup MVD_SN : "{6B295E57D03633E3}Prefabs/Groups/BLUFOR/TCF_Group_MVD_SOBR_Snaypery.et" {
  components {
@@ -153,110 +188,90 @@ SCR_AIGroup MVD_SN : "{6B295E57D03633E3}Prefabs/Groups/BLUFOR/TCF_Group_MVD_SOBR
  coords 10463.746 125.902 10359.173
  angles 0 -26.711 0
 }
-Vehicle MVD_SN_CAR1 : "{14E3FACD6F1DF9E4}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM_khaki.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_SN"
+$grp SCR_AIGroup : "{6B295ECF24290020}Prefabs/Groups/BLUFOR/TCF_Group_MVD_OMON.et" {
+ MVD_OMON1 {
+  components {
+   LL_GroupCallsign "{6B32340010181EC4}" {
+    m_iCompany 0
+    m_iPlatoon 0
+    m_iSquad 2
+   }
   }
+  coords 10433.779 125.619 10343.527
+  angles 0 -27.491 0
  }
- coords 10463.024 125.947 10361.72
- angles 1.303 63.289 0.083
+ MVD_OMON2 {
+  components {
+   LL_GroupCallsign "{6B32EA3AE47B37FE}" {
+    m_iCompany 0
+    m_iPlatoon 0
+    m_iSquad 3
+   }
+  }
+  coords 10415.893 125.976 10331.67
+  angles 0 -36.536 0
+ }
+ MVD_OMON3 {
+  components {
+   LL_GroupCallsign "{6B325E4573EB18EE}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 1
+   }
+  }
+  coords 10752.303 2.969 9767.637
+  angles 0 -172.986 0
+ }
 }
-SCR_AIGroup MVD_OMON3 : "{6B295ECF24290020}Prefabs/Groups/BLUFOR/TCF_Group_MVD_OMON.et" {
- components {
-  LL_GroupCallsign "{6B325E4573EB18EE}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 1
+$grp Vehicle : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
+ MVD_HQ_CAR1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_HQ"
+   }
   }
+  coords 10482.241 126.344 10373.14
+  angles 0 70.517 0
  }
- coords 10752.883 2.969 9769.157
- angles 0 -172.986 0
+ MVD_RUBOP1_CAR2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_RUBOP1"
+   }
+  }
+  coords 10508.979 126.266 10379.821
+  angles -0.882 80.13 0.153
+ }
+ MVD_RUBOP2_CAR2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_RUBOP2"
+   }
+  }
+  coords 10802.219 2.184 9772.252
+  angles -0.836 69 0.321
+ }
+ MVD_RUBOP3_CAR2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "MVD_RUBOP3"
+   }
+  }
+  coords 10778.08 2.655 9764.425
+  angles -0.877 78.366 0.181
+ }
 }
-Vehicle MVD_OMON3_CAR1 : "{1075736A18507260}Prefabs/Vehicles/Wheeled/UAZ452/TCF_UAZ3909_Militia.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_OMON3"
-  }
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ MVD_Freeze_West1 {
+  coords 10434.522 124.656 10336.75
  }
- coords 10749.104 3.022 9767.103
- angles -0.398 97.014 0.428
-}
-SCR_AIGroup MVD_RUBOP2 : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
- components {
-  LL_GroupCallsign "{6B32D10BE77BC787}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 2
-  }
+ MVD_Freeze_West2 {
+  coords 10507.379 126.243 10365.941
  }
- coords 10806.86 2.052 9779.804
- angles 0 159.198 0
-}
-Vehicle MVD_RUBOP2_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_RUBOP2"
-  }
+ MVD_Freeze_Coast1 {
+  coords 10751.654 4.02 9775.503
  }
- coords 10809.157 2.073 9777.35
- angles -0.922 69.803 0.173
-}
-Vehicle MVD_RUBOP2_CAR2 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_RUBOP2"
-  }
+ MVD_Freeze_Coast2 {
+  coords 10806.942 2.032 9783.002
  }
- coords 10802.955 2.187 9774.997
- angles -1.122 68.998 -0.455
-}
-SCR_AIGroup MVD_RUBOP3 : "{6B295E57B6632743}Prefabs/Groups/BLUFOR/TCF_Group_MVD_Opera.et" {
- components {
-  LL_GroupCallsign "{6B32970DFCA3A08B}" {
-   m_iCompany 0
-   m_iPlatoon 2
-   m_iSquad 3
-  }
- }
- coords 10783.405 2.559 9770.7
- angles 0 165.407 0
-}
-Vehicle MVD_RUBOP3_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_RUBOP3"
-  }
- }
- coords 10785.136 2.561 9768.63
- angles -1.144 73.132 -0.341
-}
-Vehicle MVD_RUBOP3_CAR2 : "{7F10A52ECFD8768C}Prefabs/Vehicles/Wheeled/TCF_VAZ2109/TCF_VAZ2109_Militia.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_RUBOP3"
-  }
- }
- coords 10778.962 2.671 9767.026
- angles -0.877 78.366 0.181
-}
-SCR_AIGroup MVD_PPS2 : "{6B295E5743470046}Prefabs/Groups/BLUFOR/TCF_Group_MVD_PPS.et" {
- components {
-  LL_GroupCallsign "{6B32ACA0C04F16AC}" {
-   m_iCompany 0
-   m_iPlatoon 3
-   m_iSquad 0
-  }
- }
- coords 10729.115 3.094 9771.677
- angles 0 -173.031 0
-}
-Vehicle MVD_PPS2_CAR1 : "{3A6CEA5BB63ADA9D}Prefabs/Vehicles/Wheeled/TCF_UAZ469UM/TCF_UAZ469UM.et" {
- components {
-  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
-   m_sGroupName "MVD_PPS2"
-  }
- }
- coords 10727.322 3.124 9769.378
- angles 0 96.969 0
 }
